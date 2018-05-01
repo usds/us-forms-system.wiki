@@ -20,8 +20,9 @@
 * Tutorials
 * Videos
 ### Release Notes
-### How to Contribute
+### Community
 * Contribution Guidelines
 * Submitting Issues
 * Feature Requests
+* Communications List
 ### Agencies Using the U.S. Forms System
