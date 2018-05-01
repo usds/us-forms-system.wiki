@@ -1,24 +1,24 @@
-Home
-Project
+# Home
+# Project
 * Project Charter - Phase 1
 * Product Roadmap
 * Analytics Strategy
-Research
+# Research
 * User Interviews
 * Personas/Profiles
 * Comparative Analysis
-Process
+# Process
 * Prioritization
 * Workflow
 * Issue Label Usage
 * Release Process
-Developer Docs
+# Developer Docs
 * Examples
 * Tutorials
 * Videos
-Release Notes
-How to Contribute
+# Release Notes
+# How to Contribute
 * Contribution Guidelines
 * Submitting Issues
 * Feature Requests
-Agencies Using the U.S. Forms System
+# Agencies Using the U.S. Forms System
