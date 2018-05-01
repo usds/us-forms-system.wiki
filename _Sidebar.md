@@ -5,8 +5,11 @@
 * Analytics Strategy
 # Research
 * User Interviews
+   * Interview Date
+   * Interview Date
 * Personas/Profiles
 * Comparative Analysis
+   * Examples
 # Process
 * Prioritization
 * Workflow
