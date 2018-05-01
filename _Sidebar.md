@@ -2,8 +2,13 @@
 ### Project
 * Project Charter - Phase 1
 * Product Roadmap
+   * Phase 1 Milestones
 * Analytics Strategy
+* Reporting
 ### Research
+* Strategy
+* Tools
+   * Developer Interview Template
 * User Interviews
    * Interview Date
    * Interview Date
