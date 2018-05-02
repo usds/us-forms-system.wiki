@@ -6,7 +6,7 @@
 * Analytics Strategy
 * Reporting
 ### Research
-* Strategy
+* [Strategy](https://github.com/usds/us-forms-system/wiki/Research-Strategy)
 * Tools
    * Developer Interview Template
 * User Interviews
