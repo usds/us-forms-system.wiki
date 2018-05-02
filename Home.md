@@ -1,6 +1,8 @@
 # U.S. Forms System
 
-Welcome to the us-forms-system wiki! We'll be documenting our progress and process here as we get the code library ready for use. Eventually developer documentation and guidance around best practices for form design and development will be found in this wiki, as well.
+Welcome to the us-forms-system wiki! 
+
+We'll be documenting our progress and process here as we get the code library ready for use. Eventually developer documentation and guidance around best practices for form design and development will be found in this wiki, as well.
 
 ***THIS IS A WORK IN PROGRESS.***
 
