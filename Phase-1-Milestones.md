@@ -1,2 +1,32 @@
-* June
-   * USDS Hackathon
+#### May
+* Community guidelines proposed
+* Contributor guidelines drafted
+* Wiki fleshed out
+* Code abstracted to repo
+* Vets.gov using repo (instead of custom)
+* First CAP goal report
+#### June
+* Contractor(s) available to help
+* Refactoring
+   * Testing
+   * SASS
+* Initial drafts of developer documentation ready
+* Nail down agency client
+* USDS Hackathon
+* Ongoing doc updates
+#### July
+* Start discussions for future home
+* Guinea pig contributions
+* Ongoing code & doc updates
+#### Aug
+* Exemplars
+   * Easy
+   * Medium
+   * Hard
+* Initial guidance documentation ready
+   * Best practices
+      * design
+   * Making the case for using the library
+#### Sep
+* Agency client releases form
+* Release
