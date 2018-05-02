@@ -16,6 +16,7 @@
 * Personas/Profiles
 * Comparative Analysis
    * [Examples](https://github.com/usds/us-forms-system/wiki/Open-Source-Examples)
+* [Relevant Articles](https://github.com/usds/us-forms-system/wiki/Relevant-Articles)
 ### Process
 * Prioritization
 * Workflow
