@@ -29,5 +29,6 @@
    * Making the case for using the library
    * PRA implications
 #### Sep
+* More exemplars?
 * Agency client releases form
-* Release
+* Release Phase 1
