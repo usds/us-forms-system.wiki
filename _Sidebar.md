@@ -2,7 +2,7 @@
 ### Project
 * [Project Charter - Phase 1](https://github.com/usds/us-forms-system/wiki/Project-Charter--(Phase-1))
 * Product Roadmap
-   * [Phase 1 Miliestones](https://github.com/usds/us-forms-system/wiki/Phase-1-Milestones)
+   * [Phase 1 Milestones](https://github.com/usds/us-forms-system/wiki/Phase-1-Milestones)
 * Analytics Strategy
 * Reporting
 ### Research
