@@ -25,8 +25,9 @@
    * Hard
 * Initial guidance documentation ready
    * Best practices
-      * design
+      * designing forms
    * Making the case for using the library
+   * PRA implications
 #### Sep
 * Agency client releases form
 * Release
