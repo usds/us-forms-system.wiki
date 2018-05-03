@@ -79,7 +79,7 @@ The following are **out of scope** for this project:
 * Contributions from identified "guinea pig" developers
 * Ongoing code & doc updates
 #### Aug
-* Exemplar for creation
+* Exemplar forms created
    * Easy _(form TBD)_
    * Medium _(form TBD)_
    * Hard _(form TBD)_
