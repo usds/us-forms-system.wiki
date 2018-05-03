@@ -31,4 +31,4 @@
 #### Sep
 * More exemplars?
 * Agency client releases form
-* Release Phase 1
+* Release Phase 1, with listing on [code.gov](http://www.code.gov)
