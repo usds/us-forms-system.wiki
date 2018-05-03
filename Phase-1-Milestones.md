@@ -1,34 +1,34 @@
 #### May
 * Community guidelines proposed
 * Contributor guidelines drafted
-* Wiki fleshed out
+* Wiki in use for project documentation and communication
 * Code abstracted to repo
-* Vets.gov using repo (instead of custom)
+* Vets.gov using U.S. Forms System repo
 * First CAP goal report
 #### June
 * Contractor(s) available to help
-* Refactoring
+* Refactors
    * Testing
    * SASS
 * Initial drafts of developer documentation ready
-* Nail down agency client
-* USDS Hackathon
-* Ongoing doc updates
+* Agency client identified
+* USDS Hackathon to test usability of library
 #### July
-* Start discussions for future home
-* Guinea pig contributions
+* Start discussions for future home of U.S. Forms System
+* Contributions from identified "guinea pig" developers
 * Ongoing code & doc updates
 #### Aug
-* Exemplars
-   * Easy
-   * Medium
-   * Hard
+* Exemplar forms created
+   * Easy _(form TBD)_
+   * Medium _(form TBD)_
+   * Hard _(form TBD)_
 * Initial guidance documentation ready
    * Best practices
       * designing forms
    * Making the case for using the library
-   * PRA implications
+   * PRA basics
 #### Sep
 * More exemplars?
-* Agency client releases form
-* Release Phase 1, with listing on [code.gov](http://www.code.gov)
+* Phase 2 work plan created
+* Agency client releases form in production
+* Release Phase 1 of U.S. Forms System, with listing on [code.gov](http://www.code.gov)
