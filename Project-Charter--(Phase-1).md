@@ -90,6 +90,7 @@ The following are **out of scope** for this project:
    * PRA basics
 #### Sep
 * More exemplars?
+* Phase 2 work plan created
 * Agency client releases form in production
 * Release Phase 1 of U.S. Forms System, with listing on [code.gov](http://www.code.gov)
 
