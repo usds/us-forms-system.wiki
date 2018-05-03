@@ -18,7 +18,6 @@ The following should be informed about progress and/or major technical decisions
 The team uses the following methods for communication:
 * HipChat: "Forms System" channel used for daily communication amongst team members
 * GitHub: Code, documentation, issues, and Kanban project board is in the usds/us-forms-system repository.
-  * **TO-DO**: *define community, contribution, licensing within GitHub ([issue #18](https://github.com/usds/us-forms-system/issues/18))*
 * Email for communication with people outside of the project team
 * Bi-Weekly internal meetings (in-person/phone) for project team, currently Mon and Thurs at 9:30am EST
 * As-needed/requested in-person/phone meetings with other stakeholders
