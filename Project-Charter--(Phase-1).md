@@ -103,8 +103,8 @@ Additionally, we will continue to rely on:
 * OMB and USDS Executive support
 * USDS resource commitments
   * Both Anne Kainic and Ju-Lie McReynolds will remain 1x allocated for phase 1 of this project
-  * Ellen Butters will remain available at least 0.5x for phase 1 of this project
-  * Julie Meloni will remain available at least 0.2x for phase 1 of this project
+  * Ellen Butters will remain available at least 0.8x for phase 1 of this project
+  * Julie Meloni will remain available as administrative POC for phase 1 of this project
 
 ## Exit Criteria
 We have successfully met our project goal (see project goals and exit plan).  
