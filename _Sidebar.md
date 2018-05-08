@@ -4,7 +4,7 @@
 * Product Roadmap
    * [Phase 1 Milestones](https://github.com/usds/us-forms-system/wiki/Phase-1-Milestones)
 * Analytics Strategy
-* [Progress Reporting]((https://github.com/usds/us-forms-system/wiki/Progress-Reporting)
+* [Progress Reporting](https://github.com/usds/us-forms-system/wiki/Progress-Reporting)
 ### Research
 * [Strategy](https://github.com/usds/us-forms-system/wiki/Research-Strategy)
 * Tools
