@@ -9,10 +9,10 @@ _Note: This is a **work-in-progress document**. The inventory will not be reflec
 
 ![Instructions](images/Footer.png)
 
-## 3. Title
+## 3. Progress Bar
 
 ![Instructions](images/Progress-Bar.png)
 
-## 4. Form Subtitle
-## 5. Progress Bar
+## 4. Title
+## 5. Subtitle
 
