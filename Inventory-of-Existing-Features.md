@@ -18,5 +18,6 @@ _Note: This is a **work-in-progress document**. The inventory will not be reflec
 ![Image of Form Title](images/Title.jpg)
 
 ## 5. Subtitle
+![Image of Form Subtitle](images/Subtitle.jpg)
 
 
