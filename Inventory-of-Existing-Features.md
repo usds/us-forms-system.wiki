@@ -19,4 +19,4 @@ _Note: This is a **work-in-progress document**. The inventory will not be reflec
 
 ## 5. Subtitle
 
-![Image of How US Forms System Works](images/How-US-Forms-Work.png)
+
