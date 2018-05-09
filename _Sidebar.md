@@ -14,7 +14,7 @@
    * [Developer: 04.18.2018](https://github.com/usds/us-forms-system/wiki/Developer-Interview:-04.18.2018)
    * [Developer: 04.19.2018](https://github.com/usds/us-forms-system/wiki/Developer-Interview:-04.19.2018)
 * Feature Research
-   * Inventory of existing features
+   * [Inventory of Existing Features](https://github.com/usds/us-forms-system/wiki/_new)
 * Personas/Profiles
 * Comparative Analysis
    * [Examples](https://github.com/usds/us-forms-system/wiki/Open-Source-Examples)
