@@ -70,7 +70,7 @@ You can use buttons to proceed to another form section, return to a previous for
 ## 16. Conditional Form Fields 
 You can set follow up questions to appear only if the user answers a form question a particular way.
 
-![Image of Conditional Form Fields](images/Conditional-fields.jpg)
+![Image of Conditional Form Fields](images/Conditional-Fields.jpg)
 
 ## 17. Duplicate Multiple Form Groups
 When you need to collect multiple items with the same form questions, such as Addresses in a time period, Jobs in a time period, or Employment in a time period, you can use this feature.
