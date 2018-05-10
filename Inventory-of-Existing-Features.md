@@ -26,4 +26,52 @@ This widget indicates to the user where they are in the process of the form. It 
 
 ## 6. Date
 
+![Image of a string of three Date fields](images/Date.jpg)
+
+## 7. Alerts
+This feature can be used in several color variations, with or without icons, to indicate a warning, an error, or contextual information.
+
+![Image of three alert variations](alerts/Date.jpg)
+
+## 8. Hidden Contextual Information
+This feature can be used in several color variations, with or without icons, to indicate a warning, an error, or contextual information.
+
+![Image of three alert variations](alerts/Date.jpg)
+
+## 9. Radio Button Group
+A group of options where the user can only select item.
+
+![Image of Radio Button Group](images/Boolean-radio.jpg)
+
+## 10. Checkbox Group
+A group of options where the user can select multiple items.
+
+![Image of Checkbox Group](images/Boolean-checkbox.jpg)
+
+## 11. Contextual Error Message
+This indicates to the user that they have either not filled out a required field or they have not done so within the form's parameters. You can set a custom error message to help the user progress with the form. 
+
+![Image of error message](images/error.jpg)
+
+## 12. Required Field
+You can require a user to fill out any discrete form item. If user does not fill the item, they will automatically get an contextual error message (see above).
+
+![Image of Date fields](images/Required-field.jpg)
+
+## 13. Action Buttons
+You can use buttons to proceed to another form section, return to a previous form section, or submit the form.
+
+![Image of action buttons](images/Action Buttons.jpg)
+
+## 14. Custom Validation
+
+## 15. Duplicate Multiple Form Groups
+When you need to collect multiple items with the same form questions, such as Addresses in a time period, Jobs in a time period, or Employment in a time period, you can use this feature.
+
+## 16. Review Page
+
+
+
+
+
 
