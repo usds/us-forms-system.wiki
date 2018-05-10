@@ -21,6 +21,9 @@ This widget indicates to the user where they are in the process of the form. It 
 ![Image of Form Title](images/Title.jpg)
 
 ## 5. Subtitle
+
 ![Image of Form Subtitle](images/Subtitle.jpg)
+
+## 6. Date
 
 
