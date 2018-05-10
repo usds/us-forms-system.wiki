@@ -51,7 +51,7 @@ A group of options where the user can select multiple items.
 ## 11. Contextual Error Message
 This indicates to the user that they have either not filled out a required field or they have not done so within the form's parameters. You can set a custom error message to help the user progress with the form. 
 
-![Image of error message](images/error.jpg)
+![Image of error message](images/Error.jpg)
 
 ## 12. Required Field
 You can require a user to fill out any discrete form item. If user does not fill the item, they will automatically get an contextual error message (see above).
@@ -61,7 +61,7 @@ You can require a user to fill out any discrete form item. If user does not fill
 ## 13. Action Buttons
 You can use buttons to proceed to another form section, return to a previous form section, or submit the form.
 
-![Image of action buttons](images/Action Buttons.jpg)
+![Image of action buttons](images/Action-Buttons.jpg)
 
 ## 14. Custom Validation
 
