@@ -31,12 +31,12 @@ This widget indicates to the user where they are in the process of the form. It 
 ## 7. Alerts
 This feature can be used in several color variations, with or without icons, to indicate a warning, an error, or contextual information.
 
-![Image of three alert variations](alerts/Date.jpg)
+![Image of three alert variations](images/Alerts.jpg)
 
 ## 8. Hidden Contextual Information
 This feature can be used in several color variations, with or without icons, to indicate a warning, an error, or contextual information.
 
-![Image of three alert variations](alerts/Date.jpg)
+![Image of three alert variations](images/Date.jpg)
 
 ## 9. Radio Button Group
 A group of options where the user can only select item.
