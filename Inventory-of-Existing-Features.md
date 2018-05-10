@@ -63,12 +63,14 @@ You can use buttons to proceed to another form section, return to a previous for
 
 ![Image of action buttons](images/Action-Buttons.jpg)
 
-## 14. Password Validation
+## 14. Password
 
-## 15. Duplicate Multiple Form Groups
+## 15. Password Validation
+
+## 16. Duplicate Multiple Form Groups
 When you need to collect multiple items with the same form questions, such as Addresses in a time period, Jobs in a time period, or Employment in a time period, you can use this feature.
 
-## 16. Review Page
+## 17. Review Page
 
 
 
