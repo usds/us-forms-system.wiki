@@ -75,7 +75,10 @@ You can set follow up questions to appear only if the user answers a form questi
 ## 17. Duplicate Multiple Form Groups
 When you need to collect multiple items with the same form questions, such as Addresses in a time period, Jobs in a time period, or Employment in a time period, you can use this feature.
 
-## 18. Review Page
+## 18. Linear Form Sections
+When you have a long form, or a form that has a lot of conditional questions, you can break up your form into sections that make it less overwhelming for users. The sections you designate will automatically correspond to the Progress Bar feature (see #3 above).
+
+## 19. Review Page
 
 
 
