@@ -75,31 +75,42 @@ This feature hides contextual info so that the user is not distracted by it unle
 
 ![Image of Hidden Contextual Info Box](images/Contextual-info-hidden.jpg)
 
+[↑ Top](#table-of-existing-features)
 
 ## 9. Radio Button Group
 A group of options where the user can only select item.
 
 ![Image of Radio Button Group](images/Boolean-radio.jpg)
 
+[↑ Top](#table-of-existing-features)
+
 ## 10. Checkbox Group
 A group of options where the user can select multiple items.
 
 ![Image of Checkbox Group](images/Boolean-checkbox.jpg)
+
+[↑ Top](#table-of-existing-features)
 
 ## 11. Contextual Error Message
 This indicates to the user that they have either not filled out a required field or they have not done so within the form's parameters. You can set a custom error message to help the user progress with the form. 
 
 ![Image of error message](images/Error.jpg)
 
+[↑ Top](#table-of-existing-features)
+
 ## 12. Required Field
 You can require a user to fill out any discrete form item. If user does not fill the item, they will automatically get an contextual error message (see above).
 
 ![Image of Date fields](images/Required-field.jpg)
 
+[↑ Top](#table-of-existing-features)
+
 ## 13. Action Buttons
 You can use buttons to proceed to another form section, return to a previous form section, or submit the form.
 
 ![Image of action buttons](images/Action-Buttons.jpg)
+
+[↑ Top](#table-of-existing-features)
 
 ## 14. Password
 
@@ -110,6 +121,8 @@ You can set follow up questions to appear only if the user answers a form questi
 
 ![Image of Conditional Form Fields](images/Conditional-Fields.jpg)
 
+[↑ Top](#table-of-existing-features)
+
 ## 17. Duplicate Multiple Form Groups
 When you need to collect multiple items with the same form questions, such as Addresses in a time period, Jobs in a time period, or Employment in a time period, you can use this feature.
 
@@ -117,6 +130,8 @@ When you need to collect multiple items with the same form questions, such as Ad
 When you have a long form, or a form that has a lot of conditional questions, you can break up your form into sections that make it less overwhelming for users. The sections you designate will automatically correspond to the Progress Bar feature (see #3 above).
 
 ## 19. Review Page
+
+[↑ Top](#table-of-existing-features)
 
 
 
