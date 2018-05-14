@@ -2,7 +2,7 @@
 _Note: This is a **work-in-progress document**. The inventory will not be reflective of truth until this document is complete._
 
 # Table of Existing Features
-See [below](#existing-features) for more information about each of these features. For feature gaps, check out the [sibling page](https://github.com/usds/us-forms-system/wiki/Inventory-of-Feature-Gaps) on the wiki. 
+See [below](#more-info-on-existing-features) for more information about each of these features. For feature gaps, check out the [sibling page](https://github.com/usds/us-forms-system/wiki/Inventory-of-Feature-Gaps) on the wiki. 
 
 | List Number | Feature  | Description |
 | ------------- | ------------- | ------------- |
