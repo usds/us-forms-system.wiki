@@ -22,7 +22,7 @@ See [below](#existing-features) for more information about each of these feature
 | Feature  | Description | Example Form (URL) |
 
 
-# [More Information about Existing Features](#existing-features)
+# Existing Features
 
 ## 1. Form Instructions (Intro Page)
 This widget allows you to provide important information, warnings, or step-by-step instructions to users before they fill out a form.
