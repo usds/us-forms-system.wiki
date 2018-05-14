@@ -1,5 +1,5 @@
 ## Table of Features
-(Links will anchor down to visual examples and more info)
+Links anchor down to visual examples and more info.
 
 _Note: This is a **work-in-progress document**. The inventory will not be reflective of truth until this document is complete._
 
