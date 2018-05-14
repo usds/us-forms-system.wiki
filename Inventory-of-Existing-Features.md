@@ -20,13 +20,13 @@ See [below](#more-info-on-existing-features) for more information about each of 
 | [12](#12-required-field) | Required Field | Require any field. Validation is included. |
 | [13](#13-action-buttons) | Action Buttons | Section navigation (Proceed / Return) or Submit Form |
 | [14](#14-password) | Password | **Description TBD** |
-| [15](#15-password-or-any-duplicate-field-validation) | Password Validation | **Description TBD** |
+| [15](#15-password-or-any-duplicate-field-validation) | Password (or any duplicate field) Validation | User enters duplicate data in two field. Validation included. |
 | [16](#16-conditional-form-fields) | Conditional Form Fields | Subsequent questions will appear only if the user provides particular answer |
 | [17](#17-sequential-duplicate-form-groups) | Sequential Duplicate Form Groups | Collect multiple items with the same form questions |
 | [18](#18-linear-form-sections) | Linear Form Sections | Break form into sections. Automatically tied to Progress Bar (#3) |
-| [19](#19-review-page) | Review Page | **Description TBD** |
-| [20](#20-required-checkbox-before-form-submission) | Required Checkbox Before Form Submission | **Description TBD** |
-| [21](#21-document-upload) | Document Upload | **Description TBD** |
+| [19](#19-review-page) | Review Page | User can edit all their entered data at end of form. Validation included. |
+| [20](#20-required-checkbox-before-form-submission) | Required Checkbox Before Form Submission | User must read a text and validate reading it. Validation included. |
+| [21](#21-document-upload) | Document Upload | User uploads a file from local server to cloud location? |
 
 
 # More Info on Existing Features
