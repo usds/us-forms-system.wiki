@@ -82,7 +82,7 @@ This feature hides contextual info so that the user is not distracted by it unle
 [↑ Top](#table-of-existing-features)
 
 ## 9. Radio Button Group
-A group of options where the user can only select item.
+A group of options where the user can only select a single item.
 
 ![Image of Radio Button Group](images/Boolean-radio.jpg)
 
