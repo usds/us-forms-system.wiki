@@ -6,24 +6,24 @@ See [below](#existing-features) for more information about each of these feature
 
 | List Number | Feature  | Description |
 | ------------- | ------------- | ------------- |
-| 1 | Form Instructions  | Description |
-| 2 | Form Footer  | Description |
-| 3 | Progress Bar  | Description |
-| 4 | Title  | Description |
-| 5 | Subtitle  | Description |
-| 6 | Date | Description | 
-| 7 | Alerts | Description | 
-| 8 | Hidden Contextual Information | Description |
-| 9 | Radio Button Group | Description |
-| 10 | Checkbox Group | Description |
-| 11 | Contextual Error Message | Description |
-| 12 | Required Field | Description |
-| 13 | Action Buttons | Description |
-| 14 | Password | Description |
-| 15 | Password Validation | Description |
-| 16 | Conditional Form Fields | Description |
-| 17 | Duplicate Multiple Form Groups | Description |
-| 18 | Linear Form Sections | Description |
+| 1 | Form Instructions  | Provide important information, warnings, or step-by-step instructions |
+| 2 | Form Footer  | Footer on every page of form (if multi-page) |
+| 3 | Progress Bar  | Non-interactive visual element |
+| 4 | Title  | Title of Form |
+| 5 | Subtitle  | Appears below title of form |
+| 6 | Date | Date Picker (and validations?) | 
+| 7 | Alerts | Indicate a warning, an error, or contextual information. Many colors and icons. | 
+| 8 | Hidden Contextual Information | Hide and show contextual information |
+| 9 | Radio Button Group | User selects one option from a group |
+| 10 | Checkbox Group | User selects any number of options from a group |
+| 11 | Contextual Error Message | Field validation, including option for custom message |
+| 12 | Required Field | Require any field. Validation is included. |
+| 13 | Action Buttons | Section navigation (Proceed / Return) or Submit Form |
+| 14 | Password | TBD |
+| 15 | Password Validation | TBD |
+| 16 | Conditional Form Fields | Subsequent questions will appear only if the user provides particular answer |
+| 17 | Duplicate Multiple Form Groups | Collect multiple items with the same form questions |
+| 18 | Linear Form Sections | Break form into sections. Automatically tied to Progress Bar (#3) |
 | 19 | Review Page | Description |
 
 # More Info on Existing Features
