@@ -15,16 +15,16 @@ See [below](#more-info-on-existing-features) for more information about each of 
 | [7](#7-alerts) | Alerts | Indicate a warning, an error, or contextual information. Many colors and icons. | 
 | [8](#8-hidden-contextual-information) | Hidden Contextual Information | Hide and show contextual information |
 | [9](#9-radio-button-group) | Radio Button Group | User selects one option from a group |
-| 10 | Checkbox Group | User selects any number of options from a group |
-| 11 | Contextual Error Message | Field validation, including option for custom message |
-| 12 | Required Field | Require any field. Validation is included. |
-| 13 | Action Buttons | Section navigation (Proceed / Return) or Submit Form |
-| 14 | Password | **Description TBD** |
-| 15 | Password Validation | **Description TBD** |
-| 16 | Conditional Form Fields | Subsequent questions will appear only if the user provides particular answer |
-| 17 | Duplicate Multiple Form Groups | Collect multiple items with the same form questions |
-| 18 | Linear Form Sections | Break form into sections. Automatically tied to Progress Bar (#3) |
-| 19 | Review Page | **Description TBD** |
+| [10](#10-checkbox-group) | Checkbox Group | User selects any number of options from a group |
+| [11](#11-contextual-error-message) | Contextual Error Message | Field validation, including option for custom message |
+| [12](#12-required-field) | Required Field | Require any field. Validation is included. |
+| [13](#13-action-buttons) | Action Buttons | Section navigation (Proceed / Return) or Submit Form |
+| [14](#14-password) | Password | **Description TBD** |
+| [15](#15-password-validation) | Password Validation | **Description TBD** |
+| [16](#16-conditional-form-fields) | Conditional Form Fields | Subsequent questions will appear only if the user provides particular answer |
+| [17](#17-duplicate-multiple-form-groups) | Duplicate Multiple Form Groups | Collect multiple items with the same form questions |
+| [18](#18-linear-form-sections) | Linear Form Sections | Break form into sections. Automatically tied to Progress Bar (#3) |
+| [19](#19-review-page) | Review Page | **Description TBD** |
 
 # More Info on Existing Features
 
