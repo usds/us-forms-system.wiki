@@ -11,4 +11,4 @@ The following table is a list of known feature gaps in the current version of th
 | Identity Management and Authentication | Currently no support for managing identity (login models, etc)  | URL TBD  |
 | Save-as-you-go | Currently no support for saving form information  | Example URL TBD  |
 | Interactive Navigation Bar  | Currently no support for interactive navigation progress bar. The progress bar currently included is non-interactive. | Example URL TBD |
-| Upload Attachments  | Includes UI for uploading and Back-end for data submission | DHS Fee Waiver [Form I-912](https://www.uscis.gov/i-912) |
+| Upload Attachments  | Includes UI for uploading and Back-end for data submission | [DHS Fee Waiver Form I-912](https://www.uscis.gov/i-912) |
