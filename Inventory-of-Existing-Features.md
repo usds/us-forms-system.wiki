@@ -138,6 +138,11 @@ When you have a long form, or a form that has a lot of conditional questions, yo
 
 [↑ Top](#table-of-existing-features)
 
+## 20. Required Checkbox Before Form Submission
+If your form requires a user to indicate they have read Terms & Conditions, a Privacy Policy, or any other text before submitting the form, you can use this feature. It includes a checkbox and short-form text that can include relevant link/s to the full text on separate page/s on your site.
+
+[↑ Top](#table-of-existing-features)
+
 
 
 
