@@ -146,6 +146,7 @@ When you need to collect multiple items with the same form questions, such as Ad
 When you have a long form, or a form that has a lot of conditional questions, you can break up your form into sections that make it less overwhelming for users. The sections you designate will automatically correspond to the Progress Bar feature (see #3 above).
 
 ## 19. Review Page
+When you build a form with more than one section (shown by the segments in a progress bar), the review page lets users edit all of their entered form data without having to go back one page at a time.
 
 ![Image of Review Page](images/Review-Page.jpg)
 
