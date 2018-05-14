@@ -6,7 +6,7 @@ See [below](#existing-features) for more information about each of these feature
 
 | List Number | Feature  | Description |
 | ------------- | ------------- | ------------- |
-| 1 | Form Instructions  | Provide important information, warnings, or step-by-step instructions |
+| [1](##form-instructions) | Form Instructions  | Provide important information, warnings, or step-by-step instructions |
 | 2 | Form Footer  | Footer on every page of form (if multi-page) |
 | 3 | Progress Bar  | Non-interactive visual element |
 | 4 | Title  | Title of Form |
@@ -28,7 +28,7 @@ See [below](#existing-features) for more information about each of these feature
 
 # More Info on Existing Features
 
-## 1. Form Instructions (Intro Page)
+## 1. Form Instructions
 This widget allows you to provide important information, warnings, or step-by-step instructions to users before they fill out a form.
 
 ![Image of Instructions](images/Instructions.png)
