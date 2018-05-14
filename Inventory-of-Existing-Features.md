@@ -6,15 +6,15 @@ See [below](#more-info-on-existing-features) for more information about each of 
 
 | List Number | Feature  | Description |
 | ------------- | ------------- | ------------- |
-| [1](#1.-form-instructions) | Form Instructions  | Provide important information, warnings, or step-by-step instructions |
-| 2 | Form Footer  | Footer on every page of form (if multi-page) |
-| 3 | Progress Bar  | Non-interactive visual element |
-| 4 | Title  | Title of Form |
-| 5 | Subtitle  | Appears below title of form |
-| 6 | Date | Date Picker (and validations?) | 
-| 7 | Alerts | Indicate a warning, an error, or contextual information. Many colors and icons. | 
-| 8 | Hidden Contextual Information | Hide and show contextual information |
-| 9 | Radio Button Group | User selects one option from a group |
+| [1](#1-form-instructions) | Form Instructions  | Provide important information, warnings, or step-by-step instructions |
+| [2](#2-form-footer) | Form Footer  | Footer on every page of form (if multi-page) |
+| [3](#3-progress-bar) | Progress Bar  | Non-interactive visual element |
+| [4](#4-title) | Title  | Title of Form |
+| [5](#5-subtitle) | Subtitle  | Appears below title of form |
+| [6](#6-date) | Date | Date Picker (and validations?) | 
+| [7](#7-alerts) | Alerts | Indicate a warning, an error, or contextual information. Many colors and icons. | 
+| [8](#8-hidden-contextual-information) | Hidden Contextual Information | Hide and show contextual information |
+| [9](#9-radio-button-group) | Radio Button Group | User selects one option from a group |
 | 10 | Checkbox Group | User selects any number of options from a group |
 | 11 | Contextual Error Message | Field validation, including option for custom message |
 | 12 | Required Field | Require any field. Validation is included. |
