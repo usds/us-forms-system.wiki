@@ -4,23 +4,27 @@ _Note: This is a **work-in-progress document**. The inventory will not be reflec
 # Table of Existing Features
 See [below](#existing-features) for more information about each of these features
 
-| Feature  | Description | Example Form (URL) |
+| List Number | Feature  | Description |
 | ------------- | ------------- | ------------- |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-| Feature  | Description | Example Form (URL) |
-
+| 1 | Form Instructions  | Description |
+| 2 | Form Footer  | Description |
+| 3 | Progress Bar  | Description |
+| 4 | Title  | Description |
+| 5 | Subtitle  | Description |
+| 6 | Date | Description | 
+| 7 | Alerts | Description | 
+| 8 | Hidden Contextual Information | Description |
+| 9 | Radio Button Group | Description |
+| 10 | Checkbox Group | Description |
+| 11 | Contextual Error Message | Description |
+| 12 | Required Field | Description |
+| 13 | Action Buttons | Description |
+| 14 | Password | Description |
+| 15 | Password Validation | Description |
+| 16 | Conditional Form Fields | Description |
+| 17 | Duplicate Multiple Form Groups | Description |
+| 18 | Linear Form Sections | Description |
+| 19 | Review Page | Description |
 
 # Existing Features
 
