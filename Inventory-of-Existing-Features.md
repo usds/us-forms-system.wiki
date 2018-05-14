@@ -22,7 +22,7 @@ See [below](#more-info-on-existing-features) for more information about each of 
 | [14](#14-password) | Password | **Description TBD** |
 | [15](#15-password-or-any-duplicate-field-validation) | Password Validation | **Description TBD** |
 | [16](#16-conditional-form-fields) | Conditional Form Fields | Subsequent questions will appear only if the user provides particular answer |
-| [17](#17-duplicate-multiple-form-groups) | Duplicate Multiple Form Groups | Collect multiple items with the same form questions |
+| [17](#17-sequential-multi-form-groups) | Sequential Multi Form Groups | Collect multiple items with the same form questions |
 | [18](#18-linear-form-sections) | Linear Form Sections | Break form into sections. Automatically tied to Progress Bar (#3) |
 | [19](#19-review-page) | Review Page | **Description TBD** |
 
@@ -128,7 +128,7 @@ You can set follow up questions to appear only if the user answers a form questi
 
 [↑ Top](#table-of-existing-features)
 
-## 17. Duplicate Multiple Form Groups
+## 17. Sequential Multi Form Groups
 When you need to collect multiple items with the same form questions, such as Addresses in a time period, Jobs in a time period, or Employment in a time period, you can use this feature.
 
 ## 18. Linear Form Sections
