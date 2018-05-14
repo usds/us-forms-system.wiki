@@ -22,7 +22,7 @@ See [below](#more-info-on-existing-features) for more information about each of 
 | [14](#14-password) | Password | **Description TBD** |
 | [15](#15-password-or-any-duplicate-field-validation) | Password Validation | **Description TBD** |
 | [16](#16-conditional-form-fields) | Conditional Form Fields | Subsequent questions will appear only if the user provides particular answer |
-| [17](#17-sequential-multi-form-groups) | Sequential Multi Form Groups | Collect multiple items with the same form questions |
+| [17](#17-sequential-duplicate-form-groups) | Sequential Duplicate Form Groups | Collect multiple items with the same form questions |
 | [18](#18-linear-form-sections) | Linear Form Sections | Break form into sections. Automatically tied to Progress Bar (#3) |
 | [19](#19-review-page) | Review Page | **Description TBD** |
 
@@ -121,6 +121,10 @@ You can use buttons to proceed to another form section, return to a previous for
 ## 15. Password (or any duplicate field) Validation
 When you need a user to re-enter the same information (e.g. password or email) in subsequent form fields and need to validate that they correctly entered that info, use this feature.
 
+![Image of Email Address Validation](images/Duplicate-Field-Validation.jpg)
+
+[↑ Top](#table-of-existing-features)
+
 ## 16. Conditional Form Fields 
 You can set follow up questions to appear only if the user answers a form question a particular way.
 
@@ -128,18 +132,26 @@ You can set follow up questions to appear only if the user answers a form questi
 
 [↑ Top](#table-of-existing-features)
 
-## 17. Sequential Multi Form Groups
+## 17. Sequential Duplicate Form Groups
 When you need to collect multiple items with the same form questions, such as Addresses in a time period, Jobs in a time period, or Employment in a time period, you can use this feature.
+
+![Image of Sequential Duplicate Form Groups](images/Sequential-Duplicate-Form-Groups.jpg)
+
+[↑ Top](#table-of-existing-features)
 
 ## 18. Linear Form Sections
 When you have a long form, or a form that has a lot of conditional questions, you can break up your form into sections that make it less overwhelming for users. The sections you designate will automatically correspond to the Progress Bar feature (see #3 above).
 
 ## 19. Review Page
 
+![Image of Review Page](images/Review-Page.jpg)
+
 [↑ Top](#table-of-existing-features)
 
 ## 20. Required Checkbox Before Form Submission
 If your form requires a user to indicate they have read Terms & Conditions, a Privacy Policy, or any other text before submitting the form, you can use this feature. It includes a checkbox and short-form text that can include relevant link/s to the full text on separate page/s on your site.
+
+![Image of Privacy Policy Checkbox](images/Required-Checkbox.jpg)
 
 [↑ Top](#table-of-existing-features)
 
