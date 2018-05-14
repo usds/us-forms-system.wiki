@@ -29,37 +29,52 @@ This widget allows you to provide important information, warnings, or step-by-st
 
 ![Image of Instructions](images/Instructions.png)
 
+[↑ Top](#table-of-existing-features)
+
 ## 2. Form Footer (as opposed to Site footer)
 This widget appears at the bottom of every page of the form (if it has multiple pages).
 
 ![Image of Form Footer](images/Footer.png)
+
+[↑ Top](#table-of-existing-features)
 
 ## 3. Progress Bar
 This widget indicates to the user where they are in the process of the form. It includes a non-interactive, sectioned progress bar, a number to indicate how many pages there are within each section, and a title of that section.  
 
 ![Image of Progress Bar](images/Progress-Bar.png)
 
+[↑ Top](#table-of-existing-features)
+
 ## 4. Title
 
 ![Image of Form Title](images/Title.jpg)
+
+[↑ Top](#table-of-existing-features)
 
 ## 5. Subtitle
 
 ![Image of Form Subtitle](images/Subtitle.jpg)
 
+[↑ Top](#table-of-existing-features)
+
 ## 6. Date
 
 ![Image of a string of three Date fields](images/Date.jpg)
+
+[↑ Top](#table-of-existing-features)
 
 ## 7. Alerts
 This feature can be used in several color variations, with or without icons, to indicate a warning, an error, or contextual information.
 
 ![Image of three alert variations](images/Alerts.jpg)
 
+[↑ Top](#table-of-existing-features)
+
 ## 8. Hidden Contextual Information
 This feature hides contextual info so that the user is not distracted by it unless they don't understand the question.
 
 ![Image of Hidden Contextual Info Box](images/Contextual-info-hidden.jpg)
+
 
 ## 9. Radio Button Group
 A group of options where the user can only select item.
