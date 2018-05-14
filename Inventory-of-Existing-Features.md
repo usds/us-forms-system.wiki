@@ -35,6 +35,7 @@ This widget indicates to the user where they are in the process of the form. It 
 ## 6. Date
 
 ![Image of a string of three Date fields](images/Date.jpg)
+
 [Back to top](#table-of-features)
 
 ## 7. Alerts
