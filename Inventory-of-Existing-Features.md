@@ -80,7 +80,7 @@ When you have a long form, or a form that has a lot of conditional questions, yo
 
 ## 19. Review Page
 
-[Back to top](#1.-form-instructions-(intro-page))
+[Back to top](#1-form-instructions-intro-page)
 
 
 
