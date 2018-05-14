@@ -118,7 +118,8 @@ You can use buttons to proceed to another form section, return to a previous for
 
 ## 14. Password
 
-## 15. Password Validation
+## 15. Password (or any duplicate field) Validation
+When you need a user to re-enter the same information (e.g. password or email) in subsequent form fields and need to validate that they correctly entered that info, use this feature.
 
 ## 16. Conditional Form Fields 
 You can set follow up questions to appear only if the user answers a form question a particular way.
