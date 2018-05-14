@@ -1,3 +1,5 @@
+## Table of Features
+(Links will anchor down to visual examples and more info)
 
 _Note: This is a **work-in-progress document**. The inventory will not be reflective of truth until this document is complete._
 
@@ -5,16 +7,19 @@ _Note: This is a **work-in-progress document**. The inventory will not be reflec
 This widget allows you to provide important information, warnings, or step-by-step instructions to users before they fill out a form.
 
 ![Image of Instructions](images/Instructions.png)
+[Back to top](#table-of-features)
 
 ## 2. Form Footer (as opposed to Site footer)
 This widget appears at the bottom of every page of the form (if it has multiple pages).
 
 ![Image of Form Footer](images/Footer.png)
+[Back to top](#table-of-features)
 
 ## 3. Progress Bar
 This widget indicates to the user where they are in the process of the form. It includes a non-interactive, sectioned progress bar, a number to indicate how many pages there are within each section, and a title of that section.  
 
 ![Image of Progress Bar](images/Progress-Bar.png)
+[Back to top](#table-of-features)
 
 ## 4. Title
 
@@ -27,31 +32,37 @@ This widget indicates to the user where they are in the process of the form. It 
 ## 6. Date
 
 ![Image of a string of three Date fields](images/Date.jpg)
+[Back to top](#table-of-features)
 
 ## 7. Alerts
 This feature can be used in several color variations, with or without icons, to indicate a warning, an error, or contextual information.
 
 ![Image of three alert variations](images/Alerts.jpg)
+[Back to top](#table-of-features)
 
 ## 8. Hidden Contextual Information
 This feature hides contextual info so that the user is not distracted by it unless they don't understand the question.
 
 ![Image of Hidden Contextual Info Box](images/Contextual-info-hidden.jpg)
+[Back to top](#table-of-features)
 
 ## 9. Radio Button Group
 A group of options where the user can only select item.
 
 ![Image of Radio Button Group](images/Boolean-radio.jpg)
+[Back to top](#table-of-features)
 
 ## 10. Checkbox Group
 A group of options where the user can select multiple items.
 
 ![Image of Checkbox Group](images/Boolean-checkbox.jpg)
+[Back to top](#table-of-features)
 
 ## 11. Contextual Error Message
 This indicates to the user that they have either not filled out a required field or they have not done so within the form's parameters. You can set a custom error message to help the user progress with the form. 
 
 ![Image of error message](images/Error.jpg)
+[Back to top](#table-of-features)
 
 ## 12. Required Field
 You can require a user to fill out any discrete form item. If user does not fill the item, they will automatically get an contextual error message (see above).
@@ -62,6 +73,7 @@ You can require a user to fill out any discrete form item. If user does not fill
 You can use buttons to proceed to another form section, return to a previous form section, or submit the form.
 
 ![Image of action buttons](images/Action-Buttons.jpg)
+[Back to top](#table-of-features)
 
 ## 14. Password
 
@@ -71,6 +83,7 @@ You can use buttons to proceed to another form section, return to a previous for
 You can set follow up questions to appear only if the user answers a form question a particular way.
 
 ![Image of Conditional Form Fields](images/Conditional-Fields.jpg)
+[Back to top](#table-of-features)
 
 ## 17. Duplicate Multiple Form Groups
 When you need to collect multiple items with the same form questions, such as Addresses in a time period, Jobs in a time period, or Employment in a time period, you can use this feature.
@@ -80,7 +93,7 @@ When you have a long form, or a form that has a lot of conditional questions, yo
 
 ## 19. Review Page
 
-[Back to top](#1-form-instructions-intro-page)
+[Back to top](#table-of-features)
 
 
 
