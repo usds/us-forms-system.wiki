@@ -7,7 +7,7 @@ See [below](#more-info-on-existing-features) for more information about each of 
 | List Number | Feature  | Description |
 | ------------- | ------------- | ------------- |
 | [1](#1-form-instructions) | Form Instructions  | Provide important information, warnings, or step-by-step instructions |
-| [2](#2-form-footer) | Form Footer  | Footer on every page of form (if multi-page) |
+| [2](#2-form-footer-as-opposed-to-site-footer) | Form Footer  | Footer on every page of form (if multi-page) |
 | [3](#3-progress-bar) | Progress Bar  | Non-interactive visual element |
 | [4](#4-title) | Title  | Title of Form |
 | [5](#5-subtitle) | Subtitle  | Appears below title of form |
@@ -20,7 +20,7 @@ See [below](#more-info-on-existing-features) for more information about each of 
 | [12](#12-required-field) | Required Field | Require any field. Validation is included. |
 | [13](#13-action-buttons) | Action Buttons | Section navigation (Proceed / Return) or Submit Form |
 | [14](#14-password) | Password | **Description TBD** |
-| [15](#15-password-validation) | Password Validation | **Description TBD** |
+| [15](#15-password-or-any-duplicate-field-validation) | Password Validation | **Description TBD** |
 | [16](#16-conditional-form-fields) | Conditional Form Fields | Subsequent questions will appear only if the user provides particular answer |
 | [17](#17-duplicate-multiple-form-groups) | Duplicate Multiple Form Groups | Collect multiple items with the same form questions |
 | [18](#18-linear-form-sections) | Linear Form Sections | Break form into sections. Automatically tied to Progress Bar (#3) |
