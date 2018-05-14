@@ -6,8 +6,8 @@ The following table is a list of known feature gaps in the current version of th
 
 | Feature  | Description | Example Form (URL) |
 | ------------- | ------------- | ------------- |
-| Tables or Columns within form | US Forms System doesn't currently support table components within the form  | Example URL TBD  |
+| Tables or Columns within form | Currently no support for table components within the form  | Example URL TBD  |
 | Custom CSS | US Forms System leverages US Web Design Standards. Any custom styling (colors, text styles, alerts, etc) requires manual override of the current styles | Example URL TBD - VA forms? |
-| Identity Management and Authentication | US Forms System doesn't currently manage identity (login models, etc)  | URL TBD  |
-| Save-as-you-go | US Forms System doesn't currently have the ability to save form information  | Example URL TBD  |
-| Interactive Navigation Bar  | US Forms System doesn't currently offer an interactive navigation progress bar. The progress bar currently included is non-interactive. | Example URL TBD |
+| Identity Management and Authentication | Currently no support for managing identity (login models, etc)  | URL TBD  |
+| Save-as-you-go | Currently no support for saving form information  | Example URL TBD  |
+| Interactive Navigation Bar  | No current support for interactive navigation progress bar. The progress bar currently included is non-interactive. | Example URL TBD |
