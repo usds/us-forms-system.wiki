@@ -19,12 +19,12 @@ See [below](#existing-features) for more information about each of these feature
 | 11 | Contextual Error Message | Field validation, including option for custom message |
 | 12 | Required Field | Require any field. Validation is included. |
 | 13 | Action Buttons | Section navigation (Proceed / Return) or Submit Form |
-| 14 | Password | TBD |
-| 15 | Password Validation | TBD |
+| 14 | Password | **Description TBD** |
+| 15 | Password Validation | **Description TBD** |
 | 16 | Conditional Form Fields | Subsequent questions will appear only if the user provides particular answer |
 | 17 | Duplicate Multiple Form Groups | Collect multiple items with the same form questions |
 | 18 | Linear Form Sections | Break form into sections. Automatically tied to Progress Bar (#3) |
-| 19 | Review Page | Description |
+| 19 | Review Page | **Description TBD** |
 
 # More Info on Existing Features
 
