@@ -162,6 +162,8 @@ If your form requires a user to indicate they have read Terms & Conditions, a Pr
 
 ## 21. Document Upload
 
+![Image of Document Upload feature](images/Doc-Upload.jpg)
+
 [↑ Top](#table-of-existing-features)
 
 
