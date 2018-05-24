@@ -29,6 +29,9 @@ See [below](#more-info-on-existing-features) for screenshots and more informatio
 | [21](#21-document-upload) | Document Upload | User uploads a file from local server to cloud location? |
 
 
+![US Forms Logo](images/USFormsLogo.png)
+
+
 # More Info on Existing Features
 
 ## 1. Form Instructions
