@@ -14,7 +14,7 @@ _Note: This is a **work-in-progress document.**_
     1. Define user personas (and determine the smallest set of experience required, per Kasia&#39;s read out on issue #47)
     2. Interview developers or other professionals who have experience with open source communities
     3. Interview UX professionals who have experience testing open source tools
-    4. Do comparative analysis of existing &quot;good&quot; open source tools and cite patterns of their developer experience
+    4. Do a comparative analysis of existing &quot;good&quot; open source tools and cite patterns in their developer experience
     5. Research Hackathon best practices
 
 2. **Documentation**
@@ -35,7 +35,7 @@ _Note: This is a **work-in-progress document.**_
     1. Define user personas
     2. Interview USDS UX professionals to gather forms best practices for government form users (include PRA)
     3. Research best forms practices (private sector) that are also applicable
-    4. Do comparative analysis of writing styles and framing devices on best practice guides (e.g. are rhetorical questions the most effective framing device? Is a linear, step-by-step guide ideal? Or just a simple set of topics?)
+    4. Do a comparative analysis of writing styles and framing devices on best practice guides (e.g. are rhetorical questions the most effective framing device? Is a linear, step-by-step guide ideal? Or just a simple set of topics?)
     5. (optional, probably for later) Research alternative ways of integrating rhetorical questions into a form-builder GUI in order to make a seamless producer experience that organically leads to a great _end-user_ experience
 
 2. **Documentation**
