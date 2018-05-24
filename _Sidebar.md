@@ -6,7 +6,7 @@
 * Analytics Strategy
 * [Progress Reporting](https://github.com/usds/us-forms-system/wiki/Progress-Reporting)
 ### Research
-* [Strategy](https://github.com/usds/us-forms-system/wiki/Research-Strategy)
+* [Strategy](https://github.com/usds/us-forms-system/wiki/Research-&-Testing-Strategy)
 * Tools
    * [Developer Interview Template](https://github.com/usds/us-forms-system/wiki/Developer-Interview-Template)
 * User Interviews
