@@ -164,8 +164,6 @@ If your form requires a user to indicate they have read Terms & Conditions, a Pr
 [↑ Top](#table-of-existing-features)
 
 
-![US Forms Logo](images/USFormsLogo.png)
-
 
 
 
