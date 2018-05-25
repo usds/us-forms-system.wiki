@@ -21,7 +21,9 @@
    * [Feature Gaps](https://github.com/usds/us-forms-system/wiki/Inventory-of-Feature-Gaps)
 * [User Personas](https://github.com/usds/us-forms-system/wiki/User-Personas-&-Scenarios-(Phase-1))
 * Comparative Analysis
-   * [Examples](https://github.com/usds/us-forms-system/wiki/Open-Source-Examples)
+   * [Open Source Examples](https://github.com/usds/us-forms-system/wiki/Open-Source-Examples)
+   * Best Practice Guides
+   * Write-up
 * [Relevant Articles](https://github.com/usds/us-forms-system/wiki/Relevant-Articles)
 ### Process
 * Prioritization
