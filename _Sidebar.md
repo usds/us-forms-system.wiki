@@ -19,7 +19,7 @@
 * Feature Research
    * [Feature Inventory](https://github.com/usds/us-forms-system/wiki/Inventory-of-Existing-Features)
    * [Feature Gaps](https://github.com/usds/us-forms-system/wiki/Inventory-of-Feature-Gaps)
-* [Personas/Profiles](https://github.com/usds/us-forms-system/wiki/User-Personas-&-Scenarios-(Phase-1))
+* [User Personas](https://github.com/usds/us-forms-system/wiki/User-Personas-&-Scenarios-(Phase-1))
 * Comparative Analysis
    * [Examples](https://github.com/usds/us-forms-system/wiki/Open-Source-Examples)
 * [Relevant Articles](https://github.com/usds/us-forms-system/wiki/Relevant-Articles)
