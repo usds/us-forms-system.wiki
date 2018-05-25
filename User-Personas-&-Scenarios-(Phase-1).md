@@ -4,6 +4,7 @@ The user personas outlined below are informed and limited by the scope of the fi
 
 We are **not** including **end users** in our user personas for this phase, because all of the features of the form experience will have already been validated by end users and met all basic usability and accessibility requirements. If new features need to be developed on behalf of another project that has its own end user personas, then the validation would need to be completed **by that project**.
 
+---
 
 ## 1. Familiar (Less Experienced) Front End Developer
 * Currently working for the Federal Government as a client, either as an employee or contractor
@@ -16,6 +17,7 @@ We are **not** including **end users** in our user personas for this phase, beca
 ### **Scenario:**
 The **Familiar Front End Developer** has been tasked with transforming an existing government paper or PDF form into an HTML web form. They need to ascertain if the U.S. Forms System meets their form&#39;s requirements and then build it from the documentation and code alone.
 
+---
 
 ## 2. Experienced Front End Developer
 * Currently working for the Federal Government as a client, either as an employee or contractor
@@ -27,6 +29,7 @@ The **Familiar Front End Developer** has been tasked with transforming an existi
 ### **Scenario:**
 Same as above.
 
+---
 
 ## 3. Experienced Back End Developer
 * Currently working for the Federal Government as a client, either as an employee or contractor
@@ -41,6 +44,7 @@ The **Experienced Back End Developer** has been tasked with integrating a govern
 
 The **Experienced Back End Developer** has been tasked with **both making/procuring** a form data repository **and then integrating** the US Forms System with it. They would like some suggestions of the best ways to do this.
 
+---
 
 ## 4. Non-Technical Form Owner
 * Currently working for the Federal Government as a client, either as an employee or contractor (most likely the former)
