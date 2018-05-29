@@ -56,7 +56,8 @@ _Note: This is a **work-in-progress document.**_
     2. Create an inventory of missing features that exist on other government forms
     3. Determine the forms we want to use as exemplars of the tool and cite missing features necessary to build them
     4. Prioritize new features based on the exemplars
-    5. After our community starts making feature requests, new feature prioritization can evolve based on this community activity
+    5. After Hackathon, do a comparative analysis of existing form builders (both open source and non) to start a backlog of nice-to-have features.
+    6. After our community starts making feature requests, new feature prioritization can evolve based on this community activity
 
 2. **Documentation**
     1. All of the above will first be captured in the wiki, but soon they will be move to and live in issues
