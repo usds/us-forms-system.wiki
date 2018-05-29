@@ -44,6 +44,9 @@ A JavaScript tool to parse, validate, manipulate, and display dates and times.
 
 ## Examples of Relevant Government Open Source Tools
 
+### [U.S. Web Design System](https://designsystem.digital.gov/)
+A front end code and visual design system for the federal government. It allows product teams to design and build fast, accessible, mobile-friendly government websites backed by user research. It also promotes consistency of user experience across government.
+
 ### [eRegulations](https://eregs.github.io/)
 eRegulations (eRegs) is a web-based application that makes regulations easier to find, read, and understand. This open source platform was built by the Consumer Financial Protection Bureau and 18F, and is in the public domain. 
 
