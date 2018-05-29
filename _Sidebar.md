@@ -32,7 +32,7 @@
 ### Guidance and Best Practices
 * Designing Good Forms
 * Using the U.S. Forms System library
-* PRA Implications
+* [PRA Implications](https://github.com/usds/us-forms-system/wiki/PRA-Implications)
 ### Developer Docs
 * Examples
 * Tutorials
