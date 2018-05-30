@@ -21,7 +21,7 @@
    * [Feature Gaps](https://github.com/usds/us-forms-system/wiki/Inventory-of-Feature-Gaps)
 * [User Personas](https://github.com/usds/us-forms-system/wiki/User-Personas-&-Scenarios-(Phase-1))
 * Comparative Analysis
-   * Open Source Tool CA
+   * [Open Source Tool CA](https://github.com/usds/us-forms-system/wiki/Open-Source-Tools-Comparative-Analysis)
    * [Open Source Examples](https://github.com/usds/us-forms-system/wiki/Open-Source-Examples)
    * [Best Practice Guides](https://github.com/usds/us-forms-system/wiki/Best-Practices-Guide-Examples)
 * [Relevant Articles](https://github.com/usds/us-forms-system/wiki/Relevant-Articles)
