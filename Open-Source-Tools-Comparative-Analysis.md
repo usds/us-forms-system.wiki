@@ -129,10 +129,13 @@
     1. Clarity and ease of documentation
     2. Ease of installation
     3. Quality of code examples
-    4. Quality of code, as indicated by GitHub analytics
-    5. Clarity of contributor rules
-    6. Clarity/ease of licensing
     7. Ease of integration with existing tech stacks
+
+3. **Community & Outreach**
+    1. Community Engagement (GitHub analytics)
+    2. Support / Maintenance
+    3. Clear contributor rules & licensing
+    4. Self-Promotion (e.g. calls to action, incentives, etc...)
 
 -----
 
