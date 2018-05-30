@@ -3,9 +3,9 @@ _Note: This is a **work-in-progress document.**_
 
 
 ## Our Research & Testing Strategy is framed around answering these questions: 
-1. **What is necessary to make a usable open source library for _Developers_?**
-2. **What is necessary to make a usable FORMS Best Practices Guide for _both Developers and Non-technical Users_?**
-3. **What are the most important features to add to U.S. Forms System library next?**
+1. What is necessary to make a usable open source library for _Developers_?
+2. What is necessary to make a usable FORMS Best Practices Guide for _both Developers and Non-technical Users_?
+3. What are the most important features to add to U.S. Forms System library next?
 
 ---
 
