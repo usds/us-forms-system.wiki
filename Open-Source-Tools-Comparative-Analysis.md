@@ -119,7 +119,7 @@
 
 ## Criteria for Evaluation:
 
-1. **Overall Usability (can be evaluated by a UX designer)**
+1. **Overall Usability**
     1. Ease of navigation/information architecture
     2. Clarity of introduction/overview of the tool
     3. Clarity of writing overall
