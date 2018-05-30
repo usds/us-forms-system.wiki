@@ -159,6 +159,7 @@
 ## Noteworthy DX Features
 
 1. &quot;Top contributors&quot; module at bottom of Intro/home page (gamifying contribution)
+
 Source: FormBuilder
 2. Logos of companies that use the tool – module
 Source: Alpaca
