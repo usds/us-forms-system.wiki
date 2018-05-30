@@ -153,7 +153,7 @@
 
 -----
 
-## Noteworthy UX Features
+## Noteworthy DX Features
 
 1. &quot;Top contributors&quot; module at bottom of Intro/home page (gamifying contribution)
 Source: FormBuilder
