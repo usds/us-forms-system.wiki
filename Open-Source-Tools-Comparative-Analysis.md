@@ -1,7 +1,5 @@
 ***THIS IS A WORK IN PROGRESS.***
 
-# Comparative Analysis of Open Source Developer Tools
-
 ## The &quot;Competitors&quot;
 
 **Criteria for selecting them:**
@@ -95,6 +93,12 @@
 
 [Website](https://ant.design/)  |  [GitHub](https://github.com/ant-design/ant-design)
 
+**Product Attributes:**
+- Technology used
+- Adoption
+- Target Audience
+- Project Activity (latest updates, frequency of updates, etc.)
+- Extensibility of Library (e.g. can it render the submitted data in multiple formats, can new functionality be added by developer users, etc.)
 
 -----
 
@@ -102,7 +106,14 @@
 
 &quot;Storybook is a development environment for UI components. It allows you to browse a component library, view the different states of each component, and interactively develop and test components.&quot;
 
-[Website](https://storybook.js.org/](https://storybook.js.org/)  |  [GitHub](https://github.com/storybooks/storybook)
+[Website](https://storybook.js.org/)  |  [GitHub](https://github.com/storybooks/storybook)
+
+**Product Attributes:**
+- Technology used
+- Adoption
+- Target Audience
+- Project Activity (latest updates, frequency of updates, etc.)
+- Extensibility of Library (e.g. can it render the submitted data in multiple formats, can new functionality be added by developer users, etc.)
 
 -----
 
@@ -127,17 +138,17 @@
 
 ## Recurring Patterns
 
-1. Website Navigation / IA
+1. **Website Navigation / IA**
+
      1. Very clear GitHub button or link in the top navigation bar.
 
-2. GitHub Experience
-     1. For those projects with high budgets, GitHub content is 100% replicated on the website
-     2. README.md
-            1. Sometimes begins with Demo
-            2. &quot;&quot; Installation
-            3. &quot;&quot; Table of Contents
+2. **GitHub Experience**
 
-3. Visual Design
+     1. For those projects with high budgets, GitHub content is 100% replicated on the website
+     2. README.md sometimes begins with a Demo, Quick Installation directions, or a Table of Contents
+
+3. **Visual Design**
+
      1. Most have an **icon** version for their logo
 
 -----
