@@ -125,6 +125,8 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 - Project Activity (latest updates, frequency of updates, etc.)
 - Extensibility of Library (e.g. can it render the submitted data in multiple formats, can new functionality be added by developer users, etc.)
 
+[↑ Top](#table-of-existing-features)
+
 -----
 
 ## Criteria for Evaluation:
@@ -147,9 +149,13 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
     3. Clear contributor rules & licensing
     4. Self-Promotion (e.g. calls to action, incentives, etc...)
 
+[↑ Top](#table-of-existing-features)
+
 -----
 
 ## Evaluation Chart
+
+[↑ Top](#table-of-existing-features)
 
 -----
 
@@ -168,6 +174,8 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
      1. Most have an **icon** version for their logo
 
+[↑ Top](#table-of-existing-features)
+
 -----
 
 ## Noteworthy DX Features
@@ -177,3 +185,5 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 (Source: Alpaca)
 3. Ambient (embedded) demo video on intro page
 (Source: Storybook)
+
+[↑ Top](#table-of-existing-features)
