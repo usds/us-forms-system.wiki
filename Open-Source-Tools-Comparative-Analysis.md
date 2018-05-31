@@ -125,7 +125,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 - Project Activity (latest updates, frequency of updates, etc.)
 - Extensibility of Library (e.g. can it render the submitted data in multiple formats, can new functionality be added by developer users, etc.)
 
-[↑ Top](#table-of-existing-features)
+[↑ Top](#table-of-contents)
 
 -----
 
@@ -149,13 +149,23 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
     3. Clear contributor rules & licensing
     4. Self-Promotion (e.g. calls to action, incentives, etc...)
 
-[↑ Top](#table-of-existing-features)
+[↑ Top](#table-of-contents)
 
 -----
 
 ## Evaluation Chart
 
-[↑ Top](#table-of-existing-features)
+### Key:
+
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Poor Experience
+
+![#ffc2b3](https://placehold.it/15/ffc2b3/000000?text=+) Average Experience
+
+![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+) Good Experience
+
+![#2eb82e](https://placehold.it/15/2eb82e/000000?text=+) Best In Class Experience
+
+[↑ Top](#table-of-contents)
 
 -----
 
@@ -174,7 +184,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
      1. Most have an **icon** version for their logo
 
-[↑ Top](#table-of-existing-features)
+[↑ Top](#table-of-contents)
 
 -----
 
@@ -186,4 +196,4 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 3. Ambient (embedded) demo video on intro page
 (Source: Storybook)
 
-[↑ Top](#table-of-existing-features)
+[↑ Top](#table-of-contents)
