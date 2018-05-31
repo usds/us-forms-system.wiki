@@ -1,7 +1,7 @@
 ***THIS IS A WORK IN PROGRESS.***
 
 ## Table of Contents
-[Overview](#overview) | [Competitors](#the-competitors) | [Criteria for Evaluation](#criteria-for-evaluation) | Evaluation Chart | Patterns & Key Takeaways Chart | Noteworthy DX Features |
+[Overview](#overview) | [Competitors](#the-competitors) | [Criteria for Evaluation](#criteria-for-evaluation) | [Evaluation Chart](#evaluation-chart) | [Patterns & Key Takeaways Chart](#patterns--key-takeaways-chart) | [Noteworthy DX Features](#noteworthy-dx-features) |
 
 ---
 
