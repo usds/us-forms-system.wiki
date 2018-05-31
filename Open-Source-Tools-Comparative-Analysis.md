@@ -35,7 +35,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 - Project Activity (latest updates, frequency of updates, etc.)
 - Extensibility of Library (e.g. can it render the submitted data in multiple formats, can new functionality be added by developer users, etc.)
 
-* USWDS is not a competitor from a functional perspective. We are including it in the analysis because it is a good example of an open source library that supports government and had been widely adopted.
+_\* USWDS is not a competitor from a functional perspective. We are including it in the analysis because it is a good example of an open source library that supports government and had been widely adopted._
 
 ------
 
