@@ -127,7 +127,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 -----
 
-### Criteria for Evaluation:
+## Criteria for Evaluation:
 
 1. **Overall Usability**
     1. Ease of navigation/information architecture
