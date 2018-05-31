@@ -1,7 +1,7 @@
 ***THIS IS A WORK IN PROGRESS.***
 
 ## Table of Contents
-[Overview](#overview) | [Competitors](#the-competitors) | [Criteria for Evaluation](#criteria-for-evaluation) | [Evaluation Chart](#evaluation-chart) | [Patterns & Key Takeaways Chart](#patterns--key-takeaways-chart) | [Noteworthy DX Features](#noteworthy-dx-features) |
+[Overview](#overview) | [Competitors](#the-competitors) | [Criteria for Evaluation](#criteria-for-evaluation) | [Evaluation Charts](#evaluation-charts) | [Patterns & Key Takeaways Chart](#patterns--key-takeaways-chart) | [Noteworthy DX Features](#noteworthy-dx-features) |
 
 ---
 
@@ -131,7 +131,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 ## Criteria for Evaluation:
 
-1. **Overall Usability**
+1. **Usability of Site & Non-Technical Materials**
     1. Ease of navigation/information architecture
     2. Clarity of introduction/overview of the tool
     3. Clarity of writing overall
@@ -153,7 +153,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 -----
 
-## Evaluation Chart
+## Evaluation Charts
 
 ### Key:
 
@@ -164,6 +164,50 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+) Good Experience
 
 ![#2eb82e](https://placehold.it/15/2eb82e/000000?text=+) Best In Class Experience
+
+<br>
+
+### 1. Usability of Site & Non-Technical Materials
+
+| Tool        | Navigation / IA      | Intro / Overview | Guided Paths | Writing   |
+| ----------- |:--------------------:|:----------------:|:------------:|:---------:|
+| USWDS |![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)|
+| eRegs | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Alpaca Forms | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| FormBuilder | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Material UI | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Ant Design | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Storybook | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+
+<br>
+
+### 2. Usability of Code &amp; Technical Documentation
+
+| Tool           | Documentation      | Installation     | Examples     | Integration |
+| -------------- |:------------------:|:----------------:|:------------:|:-----------:|
+| USWDS |![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)|
+| eRegs | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Alpaca Forms | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| FormBuilder | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Material UI | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Ant Design | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Storybook | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+
+<br>
+
+### 3. Community &amp; Outreach
+
+| Tool          | Engagement | Support/Maintenance | Rules/Licensing | Self-Promotion |
+| ------------- |:----------:|:-------------------:|:---------------:|:--------------:|
+| USWDS |![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)| ![#c2f0c2](https://placehold.it/15/c2f0c2/000000?text=+)|
+| eRegs | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Alpaca Forms | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| FormBuilder | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Material UI | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Ant Design | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+| Storybook | ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)| ![#ccc](https://placehold.it/15/ccc/000000?text=+)|
+
+<br>
 
 [↑ Top](#table-of-contents)
 
