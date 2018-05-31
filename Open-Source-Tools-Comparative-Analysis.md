@@ -1,7 +1,7 @@
 ***THIS IS A WORK IN PROGRESS.***
 
 ## Table of Contents
-Overview | Competitors | Criteria for Evaluation | Evaluation Chart | Patterns & Key Takeaways Chart | Noteworthy DX Features |
+[Overview](#overview) | [Competitors](#the-competitors) | [Criteria for Evaluation](#criteria-for-evaluation) | Evaluation Chart | Patterns & Key Takeaways Chart | Noteworthy DX Features |
 
 ---
 
@@ -22,7 +22,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 ---
 
-## 1. U.S. Web Design System (gov)
+### 1. U.S. Web Design System (gov)
 
 &quot;A design system for building fast, accessible, mobile-friendly federal government websites.&quot;
 
@@ -37,7 +37,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 ------
 
-## 2. eRegs (gov)
+### 2. eRegs (gov)
 
 &quot;eRegulations (eRegs) is a web-based application that makes regulations easier to find, read, and understand. This  [open source](https://eregs.github.io/contributing/) platform was built by the  [Consumer Financial Protection Bureau](http://consumerfinance.gov/) and  [18F](https://18f.gsa.gov/), and is in the public domain.&quot;
 
@@ -52,7 +52,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 ------
 
-## 3. Alpaca Forms (private)
+### 3. Alpaca Forms (private)
 
 &quot;Alpaca provides the easiest way to generate interactive HTML5 forms for web and mobile applications. It uses JSON Schema and simple Handlebars templates to generate great looking, dynamic user interfaces on top of Twitter Bootstrap, jQuery UI, jQuery Mobile and HTML5.&quot;
 
@@ -67,7 +67,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 -----
 
-## 4. FormBuilder (private)
+### 4. FormBuilder (private)
 
 &quot;A jQuery plugin for drag and drop form creation, formBuilder has many options and is translatable.&quot;
 
@@ -82,7 +82,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 -----
 
-## 5. Material UI (private)
+### 5. Material UI (private)
 
 &quot;React components that implement Google&#39;s Material Design.&quot;
 
@@ -97,7 +97,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 -----
 
-## 6. Ant Design (private)
+### 6. Ant Design (private)
 
 &quot;A design system with values of Nature and Determinacy for better user experience of enterprise applications.&quot;
 
@@ -112,7 +112,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 -----
 
-## 7. Storybook (private)
+### 7. Storybook (private)
 
 &quot;Storybook is a development environment for UI components. It allows you to browse a component library, view the different states of each component, and interactively develop and test components.&quot;
 
@@ -127,7 +127,7 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 -----
 
-## Criteria for Evaluation:
+### Criteria for Evaluation:
 
 1. **Overall Usability**
     1. Ease of navigation/information architecture
@@ -149,7 +149,11 @@ The goal of this Comparative Analysis is to evaluate the attributes of several o
 
 -----
 
-## Recurring Patterns
+## Evaluation Chart
+
+-----
+
+## Patterns & Key Takeaways Chart
 
 1. **Website Navigation / IA**
 
