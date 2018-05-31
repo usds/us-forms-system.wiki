@@ -1,5 +1,15 @@
 ***THIS IS A WORK IN PROGRESS.***
 
+## Table of Contents
+Overview | Competitors | Criteria for Evaluation | Evaluation Chart | Patterns & Key Takeaways Chart | Noteworthy DX Features |
+
+---
+
+## Overview
+The goal of this Comparative Analysis is to evaluate the attributes of several open source tool "competitors" so that we can identify what works well and what doesn't work well, and thus better inform the developer experience of the U.S. Forms System. The analysis will help us optimize the tool itself, the surrounding guides & documentation, the overall GitHub experience, and the future website experience.
+
+---
+
 ## The &quot;Competitors&quot;
 
 **Criteria for selecting them:**
