@@ -100,7 +100,6 @@ Additionally, we will continue to rely on:
 * OMB and USDS Executive support
 * USDS resource commitments
   * Both Anne Kainic and Ju-Lie McReynolds will remain 1x allocated for phase 1 of this project
-  * Ellen Butters will remain available at least 0.8x for phase 1 of this project
   * Julie Meloni will remain available as administrative POC for phase 1 of this project
 
 ## Exit Criteria
@@ -118,4 +117,4 @@ The team will roll off the project once a working forms library with guidance, b
 If a working forms library is in place with supporting documentation, but examplars are not complete or an agency team has not been able to complete work to implement a form with the library, parts of the team may negotiate staying on to support that work.
 
 *If the project goal cannot be met*  
-If, due to internal or external factors, the project goal cannot be met, the team will roll off the project and will provide a post-mortem report to the Sponsor, Suzette Kent, and any other stakeholders identified by USDS leadership. The post-mortem report will include an explanation of barriers to success and summaries of any work completed, and will provide access to any work in-progress. The post-mortem report will also include recommendations for moving forward, if possible.
+If, due to internal or external factors, the project goal cannot be met, the team will roll off the project and will provide a post-mortem report to Margaret Weichert (OMB) and any other stakeholders identified by USDS leadership. The post-mortem report will include an explanation of barriers to success and summaries of any work completed, and will provide access to any work in-progress. The post-mortem report will also include recommendations for moving forward, if possible.
