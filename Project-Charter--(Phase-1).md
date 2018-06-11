@@ -3,36 +3,33 @@ The federal government maintains around 23,000 forms, which are used to carry ou
 
 As we have seen in multiple USDS engagements, web-based forms created through user-centered design methods reduce the respondent burden while producing well-structured data to the agencies for ingestion. Additionally, by using a common framework for building these forms, teams have seen a significant reduction in the amount of time required to build a form -- going from 5 months down to 5 days, in one example from the Vets.gov team. This project creates a tool for building complex web-based forms significantly faster than existing methods, using best practices in user experience and data collection, validation, and transmission.
   
-  
 ## Stakeholders
 The following should be informed about progress and/or major technical decisions.  This list may shift over time as we identify additional agencies to work with in Phase I.
 
-* Sponsor: Suzette Kent (OFCIO)
-* OMB Contacts: TBD
-  * **TO-DO**: *determine full range of contacts in handover from Bryan Swann ([issue #17](https://github.com/usds/us-forms-system/issues/17))*
-* USDS HQ: Matt Cutts, Eddie Hartwig
-* VA Digital Service team: Vets.gov product lead (TBD), Vets.gov technical lead (TBD)
-* DHS Digital Service team: Ben Warfield, Neil Sharma
+* Sponsor(s): Margaret Weichert (OMB), Suzette Kent (OFCIO)
+* USDS HQ: Matt Cutts (Acting Administrator), Eddie Hartwig (Acting Deputy Administrator)
+* VA Digital Service team: *Vets.gov product lead*, *Vets.gov technical lead*
+* DHS Digital Service team: Andrew Miller (Immigration team lead), Neil Sharma (Immigration team engineer)
 
 ## Project Communication Expectations
 The team uses the following methods for communication:
 * HipChat: "Forms System" channel used for daily communication amongst team members
 * GitHub: Code, documentation, issues, and Kanban project board is in the usds/us-forms-system repository.
 * Email for communication with people outside of the project team
-* Bi-Weekly internal meetings (in-person/phone) for project team, currently Mon and Thurs at 9:30am EST
+* Twice-weekly internal meetings (in-person/phone) for project team, currently Mon and Thurs at 9:30am EST
 * As-needed/requested in-person/phone meetings with other stakeholders
 
 ### Status Reports
 This project uses internal and external status reports, as described below.
-* **Internal** status reports are used within USDS, and are typically in "what have you done/what are you doing/what are your blockers" format during bi-weekly meetings.  At this time, no other regularly scheduled internal status reports have been requested by USDS Administration.
-* **External** status reports are used to report to stakeholders within OMB such as OFCIO.
-  * **TO-DO**: *determine preferred format, such as via email, in regular meetings, etc. ([issue #19](https://github.com/usds/us-forms-system/issues/19))*
+* **Internal** status reports are used within USDS, and are typically in "what have you done/what are you doing/what are your blockers" format during twice-weekly meetings.  At this time, no other regularly scheduled internal status reports have been requested.
+* **External** status reports are used to report to stakeholders within OMB. At this time, we provide a brief written update quarterly to OMB when they request it of us, which turns into a published update as part of the [Cross-Agency Priority Goal: Improving Customer Experience with Federal Services](https://www.performance.gov/CAP/CAP_goal_4.html) report.
 
 ## Project Team
 * [Julie Meloni](https://tools.usds.gov/team/julie-meloni),  Project Lead/Administrative POC
 * [Anne Kainic](https://tools.usds.gov/team/anne-kainic),  Engineering Lead
-* [Ellen Butters](https://tools.usds.gov/team/ellen-butters), UX Research & Design
 * [Ju-Lie McReynolds](https://tools.usds.gov/team/ju-lie-mcreynolds), Product Manager
+* [Dave Methvin](https://tools.usds.gov/team/dave-methvin), Engineering
+* [Sheri Trivedi](https://tools.usds.gov/team/sheri-trivedi), UX/Content
 * [Traci Walker](https://tools.usds.gov/team/traci-walker), Procurement/CO
 
 ## Project Goal
@@ -60,12 +57,12 @@ The following are **out of scope** for this project:
 
 ## Milestones
 #### May
-* Community guidelines proposed
+* Community guidelines proposed 
 * Contributor guidelines drafted
 * Wiki in use for project documentation and communication
 * Code abstracted to repo
 * Vets.gov using U.S. Forms System repo
-* First CAP goal report
+* First CAP goal report 
 #### June
 * Contractor(s) available to help
 * Refactors
