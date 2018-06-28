@@ -56,40 +56,7 @@ The following are **out of scope** for this project:
 * Support for non-linear form progress.
 
 ## Milestones
-#### May
-* Community guidelines proposed 
-* Contributor guidelines drafted
-* Wiki in use for project documentation and communication
-* Code abstracted to repo
-* Vets.gov using U.S. Forms System repo
-* First CAP goal report 
-#### June
-* Contractor(s) available to help
-* Refactors
-   * Testing
-   * SASS
-* Initial drafts of developer documentation ready
-* Agency client identified
-* USDS Hackathon to test usability of library
-#### July
-* Start discussions for future home of U.S. Forms System
-* Contributions from identified "guinea pig" developers
-* Ongoing code & doc updates
-#### Aug
-* Exemplar forms created
-   * Easy _(form TBD)_
-   * Medium _(form TBD)_
-   * Hard _(form TBD)_
-* Initial guidance documentation ready
-   * Best practices
-      * designing forms
-   * Making the case for using the library
-   * PRA basics
-#### Sep
-* More exemplars?
-* Phase 2 work plan created
-* Agency client releases form in production
-* Release Phase 1 of U.S. Forms System, with listing on [code.gov](http://www.code.gov)
+See https://github.com/usds/us-forms-system/wiki/Phase-1-Milestones
 
 ## Dependencies
 Successful completion of this project depends on:
