@@ -1,10 +1,10 @@
 ## May 2018
-* --Community guidelines proposed-- *complete*
-* -Contributor guidelines drafted- *complete*
-* -Wiki in use for project documentation and communication- *complete*
-* -Code abstracted to repo- *complete*
-* -Vets.gov using U.S. Forms System repo- *complete*
-* -First CAP goal report- *complete*
+* *[complete]* Community guidelines proposed 
+* *[complete]* Contributor guidelines drafted 
+* *[complete]* Wiki in use for project documentation and communication 
+* *[complete]* Code abstracted to repo 
+* *[complete]* Vets.gov using U.S. Forms System repo 
+* *[complete]* First CAP goal report
 
 #### June
 * Contractor(s) available to help
