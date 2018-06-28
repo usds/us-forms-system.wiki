@@ -1,10 +1,11 @@
 #### May
-* Community guidelines proposed
-* Contributor guidelines drafted
-* Wiki in use for project documentation and communication
-* Code abstracted to repo
-* Vets.gov using U.S. Forms System repo
-* First CAP goal report
+* -Community guidelines proposed- *complete*
+* -Contributor guidelines drafted- *complete*
+* -Wiki in use for project documentation and communication- *complete*
+* -Code abstracted to repo- *complete*
+* -Vets.gov using U.S. Forms System repo- *complete*
+* -First CAP goal report- *complete*
+
 #### June
 * Contractor(s) available to help
 * Refactors
@@ -13,10 +14,12 @@
 * Initial drafts of developer documentation ready
 * Agency client identified
 * USDS Hackathon to test usability of library
+
 #### July
 * Start discussions for future home of U.S. Forms System
 * Contributions from identified "guinea pig" developers
 * Ongoing code & doc updates
+
 #### Aug
 * Exemplar forms created
    * Easy _(form TBD)_
@@ -27,6 +30,7 @@
       * designing forms
    * Making the case for using the library
    * PRA basics
+
 #### Sep
 * More exemplars?
 * Phase 2 work plan created
