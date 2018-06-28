@@ -1,5 +1,5 @@
-#### May
-* -Community guidelines proposed- *complete*
+## May 2018
+* --Community guidelines proposed-- *complete*
 * -Contributor guidelines drafted- *complete*
 * -Wiki in use for project documentation and communication- *complete*
 * -Code abstracted to repo- *complete*
