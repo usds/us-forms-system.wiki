@@ -30,7 +30,7 @@
 * Prioritization
 * Workflow
 * Issue Label Usage
-* Release Process
+* [Release Process](https://github.com/usds/us-forms-system/wiki/Release-Process)
 ### Guidance and Best Practices
 * Designing Good Forms
 * Using the U.S. Forms System library
