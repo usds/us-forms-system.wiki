@@ -45,8 +45,8 @@ Examples of changes that trigger a major version increment include:
 * Changing the default UI rendering or validation for data types
 * Changing names or behavior of existing properties in the schema
 
-In many if not most cases, semver-major updates to included dependencies such as
-USWDS or react-jsonschema-form will also trigger the need for a semver-major update
+In many cases, semver-major updates to dependencies such as USWDS or
+react-jsonschema-form will also trigger the need for a semver-major update
 in this project as well.
 
 ## Release process
@@ -55,23 +55,23 @@ in this project as well.
 
 * We have two main branches that are never deleted:
 
-    * `master` always points to the latest release
-    * `develop` contains changes being prepped for a release
+    * `master` always points to the most recent approved updates, some of which have not been officially released
+    * `production` contains releases
 
 * When introducing a change (feature, bug fix, etc.):
 
-    1. Branch off `develop`:
+    1. Branch off `master`:
 
         ```sh
         git fetch origin
-        git checkout -b feature-foo origin/develop
+        git checkout -b feature-foo origin/master
         ```
 
-    1. Name your branch pretty much anything except `master`, `develop`, or
-       with the `release-` or `hotfix-` prefix. Suggested prefixes include
-       `refactor-`, `feature-`, `docs-`, and `patch-`.
+    1. Name your branch anything except `master` or `production`.
+       If there is a related issue, a good rule is to use the issue number and then
+       follow with a keyword or two: `154-readme-docs`
 
-    1. File your pull request to merge into the `develop` branch.
+    1. File your pull request to merge into the `master` branch.
 
 ### Publishing a new release
 
@@ -80,23 +80,24 @@ in this project as well.
 #### Create the release branch
 
 - [ ] Determine if the version is a **patch** (`#.#.#`), **minor** (`#.#.0`), or **major** (`#.0.0`) version
-- [ ] Branch off develop and use the branch name format `release-{{ version }}`.
+      based on the semver rules described above.
+- [ ] Branch off master and use the branch name format `release-{{ version }}`.
 ```
 git pull origin
-git checkout -b release-{{ version }} origin/develop
+git checkout -b release-{{ version }} origin/master
 ```
-- [ ] **If there's been further work on `develop` since branching,** merge the most recent `develop` into the version branch.
+- [ ] **When there is further work on `master` after branching,** determine whether those changes should be merged into the version branch.
 
 - - -
 
 #### Prerelease if necessary
 When releasing potentially disruptive changes, it's good practice to publish pre-releases of planned versions. These are sometimes also called release candidates. Here's how it works:
 
-- [ ] Create a new branch from the release branch (`release-{{ version }}`) with `-pre` as an additional pre-release identifier, i.e. `release-{{ version }-pre`.
+- [ ] Create a new branch from the release branch (`release-{{ version }}`) with `-pre` as an additional pre-release identifier, i.e. `release-{{ version }}-pre`.
 
 Follow the release process for your pre-release branch, with the following modifications:
 
-- [ ] Publish to `npm` with a `dist-tag`
+- [ ] Publish to `npm` with a `dist-tag`. You will need publish access to the `us-forms-system` npm repository.
 ``
 npm version {{ version }}-pre
 npm publish --tag dev
@@ -116,7 +117,8 @@ Otherwise, proceed with the next versioned release!
 - - -
 
 #### Version the release with `npm`
-`npm version` will increment the version number semantically in `package.json` and commit the changes to git. Versions will be tagged on the master branch.
+* Ensure you're on the right branch! (e.g. `release-{{ version }}`)
+* Use the `npm version` command to increment the `package.json` version number and commit the changes. 
 - [ ] **For prerelease releases:** Run `npm version prerelease --no-tag`.
 - [ ] **For patch releases:** Run `npm version patch --no-tag`.
 - [ ] **For minor releases:** Run `npm version minor --no-tag`.
@@ -124,30 +126,32 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
-#### Merge the release into `master`
+#### Merge the release into `production`
 
 - [ ] Push the version branch up to GitHub
-- [ ] Open a pull request from your release branch into `master` with the title "Release {{ version }}."
+- [ ] Open a pull request from your release branch into `production` with the title "Release {{ version }}."
 - [ ] List the key changes in the release in the pull request description.
 - [ ] Wait for all tests to complete successfully.
 - [ ] Have at least one team member approve the pull request
-- [ ] Once the pull request is approved, merge it into `master`.
+- [ ] Once the pull request is approved, merge it into `production`.
 
 - - -
 
 #### Check that the release was successful
 - [ ] Check that the [CircleCI process](https://circleci.com/gh/usds/us-forms-system) completes
 - [ ] Check that the new release was [published to npm](https://www.npmjs.com/package/us-forms-system)
-- [ ] Check that Federalist deployed the new release's fractal site: [components.designsystem.digital.gov](https://components.designsystem.digital.gov)
+- [ ] **TODO** other checklist items
 
 - - -
 
 #### Create the release in GitHub
 
-- [ ] In the `master` branch run `npm run release` to build the assets zip file. It will be created at `dist/us-forms-system-{{ version }}.zip`.
+**TODO* check that this works and is correct
+
+- [ ] In the `production` branch run `npm run release` to build the assets zip file. It will be created at `dist/us-forms-system-{{ version }}.zip`.
 - [ ] In [GitHub releases](https://github.com/usds/us-forms-system/releases) select `Draft a new release`
 - [ ] Add the `tag`: `v{{ version }}`
-- [ ] Use `target`: `master`
+- [ ] Use `target`: `production`
 - [ ] Add release notes to the body
 - [ ] Have at least one team member review the release notes
 - [ ] Attach the `zip` binary you just created
@@ -155,8 +159,8 @@ Otherwise, proceed with the next versioned release!
 
 - - -
 
-#### Merge `master` back into `develop`
-- [ ] Ensure that the `develop` branch is using the latest version
+#### Merge `production` back into `master`
+- [ ] Ensure that the `master` branch is using the latest version and has the `production` commits
 
 - - -
 
