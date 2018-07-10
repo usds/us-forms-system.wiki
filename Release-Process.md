@@ -148,7 +148,7 @@ Otherwise, proceed with the next versioned release!
 
 - [ ] Check out the `production` branch locally and `git pull upstream production`.
 - [ ] View the `package.json` file and ensure the version listed is the one just released.
-- [ ] Run `npm pack` to build the assets zip file. It will be created at `dist/us-forms-system-{{ version }}.tgz`.
+- [ ] Run `npm pack` to build the assets zip file. It will be created at `us-forms-system-{{ version }}.tgz`. *Do not* add this file to the repo.
 - [ ] In [GitHub releases](https://github.com/usds/us-forms-system/releases) select `Draft a new release`
 - [ ] Add the `tag`: `v{{ version }}`
 - [ ] Use `target`: `production`
