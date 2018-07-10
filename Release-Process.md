@@ -202,7 +202,7 @@ npm install --save-exact us-forms-system@latest
 - - -
 #### Setup the next draft release notes
 - [ ] Click "Draft a new release" from the Releases page
-- [ ] Set the target to master
+- [ ] Set the target to `production`
 - [ ] Add the title [unreleased]
 - [ ] Save draft
 
