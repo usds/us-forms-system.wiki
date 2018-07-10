@@ -11,8 +11,8 @@
 * Refactors
    * Testing
    * SASS
-* Initial drafts of developer documentation ready
-* Agency client identified
+* *[complete]* Initial drafts of developer documentation ready
+* *[complete]* Agency client identified
 * USDS Hackathon to test usability of library
 
 #### July
