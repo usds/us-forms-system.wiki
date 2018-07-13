@@ -28,6 +28,7 @@ This project uses internal and external status reports, as described below.
 * [Julie Meloni](https://tools.usds.gov/team/julie-meloni),  Project Lead/Administrative POC
 * [Anne Kainic](https://tools.usds.gov/team/anne-kainic),  Engineering Lead
 * [Ju-Lie McReynolds](https://tools.usds.gov/team/ju-lie-mcreynolds), Product Manager
+* [Fatima Noor](https://tools.usds.gov/team/fatima-noor), Product Delivery Manager
 * [Dave Methvin](https://tools.usds.gov/team/dave-methvin), Engineering
 * [Sheri Trivedi](https://tools.usds.gov/team/sheri-trivedi), UX/Content
 * [Traci Walker](https://tools.usds.gov/team/traci-walker), Procurement/CO
