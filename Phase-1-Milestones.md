@@ -7,16 +7,16 @@
 * *[complete]* First CAP goal report
 
 #### June
-* Contractor(s) available to help
-* Refactors
+* ~Contractor(s) available to help~
+* *[complete]* Refactors
    * Testing
    * SASS
 * *[complete]* Initial drafts of developer documentation ready
 * *[complete]* Agency client identified
-* USDS Hackathon to test usability of library
 
 #### July
 * Start discussions for future home of U.S. Forms System
+* USDS Hackathon to test usability of library
 * Contributions from identified "guinea pig" developers
 * Ongoing code & doc updates
 
