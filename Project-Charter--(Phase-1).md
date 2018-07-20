@@ -17,6 +17,7 @@ The team uses the following methods for communication:
 * GitHub: Code, documentation, issues, and Kanban project board is in the usds/us-forms-system repository.
 * Email for communication with people outside of the project team
 * Twice-weekly internal meetings (in-person/phone) for project team, currently Mon and Thurs at 9:30am EST
+* Twice-monthly [community calls](https://github.com/usds/us-forms-system/wiki/Communications#join-the-bi-weekly-community-calls) with contributors and other interested parties on Thurs at 3:00pm EST
 * As-needed/requested in-person/phone meetings with other stakeholders
 
 ### Status Reports
