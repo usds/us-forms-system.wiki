@@ -26,6 +26,7 @@
    * [Open Source Examples](https://github.com/usds/us-forms-system/wiki/Open-Source-Examples)
    * [Best Practice Guides](https://github.com/usds/us-forms-system/wiki/Best-Practices-Guide-Examples)
 * [Relevant Articles](https://github.com/usds/us-forms-system/wiki/Relevant-Articles)
+* July 2018 Hack-a-thon 
 ### Process
 * Prioritization
 * Workflow
