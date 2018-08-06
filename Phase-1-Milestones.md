@@ -12,13 +12,13 @@
    * Testing
    * SASS
 * *[complete]* Initial drafts of developer documentation ready
-* *[complete]* Agency client identified
+* *[complete]* Agency client identified (at this time, a few different non-VA teams are in play)
 
 #### July
-* Start discussions for future home of U.S. Forms System
-* USDS Hackathon to test usability of library
-* Contributions from identified "guinea pig" developers
-* Ongoing code & doc updates
+* *[complete]* Start discussions for future home of U.S. Forms System (ongoing; may go into FY19)
+* *[complete]* USDS Hackathon to test usability of library
+* *[complete]* Contributions from identified "guinea pig" developers (also ongoing)
+* *[complete]* Ongoing code & doc updates
 
 #### Aug
 * Exemplar forms created
