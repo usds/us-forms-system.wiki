@@ -19,7 +19,7 @@
    * [Open Source Dev: 06.01.2018](https://github.com/usds/us-forms-system/wiki/Open-Source-Dev:-06.01.2018)
    * [Hackathon Organizer: 05.14.2018](https://github.com/usds/us-forms-system/wiki/Hackathon-Organizer-Interview:-05.14.2018)
 * Feature Research
-   * [Component Inventory](https://github.com/usds/us-forms-system/wiki/Inventory-of-Existing-Features)
+   * [List of Available Form Features](https://github.com/usds/us-forms-system/wiki/List-of-Available-of-Form-Features)
    * Feature Gaps
 * [User Personas](https://github.com/usds/us-forms-system/wiki/User-Personas-&-Scenarios-(Phase-1))
 * Comparative Analysis
