@@ -8,9 +8,9 @@ To receive regular updates about this project, we encourage you to join the cont
 
 Please join our biweekly community calls as an opportunity to connect directly with the project team, get updates on what is happening on the project, ask questions, and interact with other contributors. 
 
-**When**: Every other Thursday at 2:00PM - 3:00PM EST. 
-
-To get details on how to join these calls, please email forms-request@listserv.gsa.gov. 
+**When**: Every other Thursday at 2:00PM - 3:00PM EST  
+**Participant Dial-In**: 1 (800) 330-1716  
+**Access Code**: 386 4075  
 
 ### Read-outs from Community Calls
 
