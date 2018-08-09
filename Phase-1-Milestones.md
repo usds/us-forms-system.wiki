@@ -27,7 +27,7 @@
    * Hard _(form TBD)_
 * Initial guidance documentation ready
    * Best practices
-      * designing forms
+      * ~designing forms~
    * Making the case for using the library
    * PRA basics
 
