@@ -11,8 +11,8 @@ _Note: This is a **work-in-progress document.**_
 
 ## What is necessary to make a usable open source library for _Developers_?
 1. **Research**
-    1. Define user personas (and determine the smallest set of experience required, per [Scratch Interview](https://github.com/usds/us-forms-system/wiki/Open-Source-Developer-Interview:-05.16.2018))
-    2. Interview developers or other professionals who have experience with open source communities
+    1. [Define user personas](https://github.com/usds/us-forms-system/wiki/User-Personas-&-Scenarios) (and determine the smallest set of experience required, per [Scratch Interview](https://github.com/usds/us-forms-system/wiki/Open-Source-Developer-Interview:-05.16.2018))
+    2. [Interview developers](https://github.com/usds/us-forms-system/wiki/User-Interviews) or other professionals who have experience with open source communities
     3. Interview UX professionals who have experience testing open source tools
     4. Do a comparative analysis of existing &quot;good&quot; open source tools and cite patterns in their developer experience
     5. Research Hackathon best practices
