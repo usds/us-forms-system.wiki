@@ -4,7 +4,7 @@ _Note: This is a **work-in-progress document.**_
 
 ## Our Research & Testing Strategy is framed around answering these questions: 
 1. What is necessary to make a usable open source library for _Developers_?
-2. What is necessary to make a usable FORMS Best Practices Guide for _both Developers and Non-technical Users_?
+2. What is necessary to make a usable FORMS Best Practices Guide for _both Developers and Form Owners_?
 3. What are the most important features to add to U.S. Forms System library next?
 
 ---
@@ -30,7 +30,7 @@ _Note: This is a **work-in-progress document.**_
 
 4. **Dates**
 
-## What is necessary to make a usable FORMS Best Practices Guide for _both Developers and Non-technical Users_?
+## What is necessary to make a usable FORMS Best Practices Guide for _both Developers and Form Owners_?
 1. **Research**
     1. Define user personas
     2. Interview USDS UX professionals to gather forms best practices for government form users (include PRA)
@@ -45,7 +45,7 @@ _Note: This is a **work-in-progress document.**_
 
 3. **Usability Testing**
     1. Test Idea #1: Start with a simple paper form and ask users (developers or pair of 1 developer and 1 non-technical user) to use both the tool and the Best Practices Guide to transform the form into a web form (and improve it).
-    2. Test Idea #2: Start with a more complex paper form and ask a non-technical user to use _just_ the Best Practices Guide to map out (either on paper or software they are comfortable with) a better form experience that a developer could create using the tool.
+    2. Test Idea #2: Start with a more complex paper form and ask a form owner to use _just_ the Best Practices Guide to map out (either on paper or software they are comfortable with) a better form experience that a developer could create using the tool.
     3. Write 2nd, 3rd, etc… drafts of the Guide based on test results!
 
 4. **Dates**
