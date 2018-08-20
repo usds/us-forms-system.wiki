@@ -142,6 +142,8 @@ Otherwise, proceed with the next versioned release!
 - [ ] Check that the new release was [published to npm](https://www.npmjs.com/package/us-forms-system)
 - [ ] **TODO** other checklist items
 
+If the CircleCI process fails, see the [CircleCI configuration details wiki page](https://github.com/usds/us-forms-system/wiki/CircleCI-configuration-for-test-and-deployment).
+
 - - -
 
 #### Create the release in GitHub
