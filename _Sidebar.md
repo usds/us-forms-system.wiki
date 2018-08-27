@@ -17,8 +17,7 @@
    * [Open Source Tool CA](https://github.com/usds/us-forms-system/wiki/Open-Source-Tools-Comparative-Analysis)
    * [Open Source Examples](https://github.com/usds/us-forms-system/wiki/Open-Source-Examples)
    * [Best Practice Guides](https://github.com/usds/us-forms-system/wiki/Best-Practices-Guide-Examples)
-* [Relevant Articles](https://github.com/usds/us-forms-system/wiki/Relevant-Articles)
-* July 2018 Hack-a-thon 
+* [Relevant Articles](https://github.com/usds/us-forms-system/wiki/Relevant-Articles) 
 ### Process
 * Prioritization
 * Workflow
