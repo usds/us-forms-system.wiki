@@ -17,4 +17,6 @@ ERR! publish Failed PUT 401
 npm ERR! code E401
 npm ERR! 404 You must be logged in to publish packages
 ```
-If this occurs, you must log into an account with permission to publish the package (i.e., one that has been added with read-write access via `npm owner add`), create a new token, and use that for the `NPM_TOKEN` CircleCI environment variable. The account currently used to publish is `usds-publisher` because it is not possible to enable two-factor authentication for accounts that are used to publish in CircleCI.
+If this occurs, you must log into an account with permission to publish the package (i.e., one that has been added with read-write access via `npm owner add`), [create a new token](https://circleci.com/blog/publishing-npm-packages-using-circleci-2-0/), and use that for the `NPM_TOKEN` CircleCI environment variable. 
+
+The account currently used to publish is `usds-publisher` because it is not possible to enable two-factor authentication for accounts that are used to publish in CircleCI. Personal accounts should always use 2FA to reduce the chances of compromise. The login information should be shared via LastPass with the Engineering team members and the Engineering CoP Lead.
