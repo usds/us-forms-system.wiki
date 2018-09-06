@@ -33,9 +33,7 @@
 * Videos
 ### Release Notes
 ### Community
-* Contribution Guidelines
-* Report a Bug
-* Request a Feature
-* Ask a Question
+* Guidelines for contributing
+* How to report bugs, request features and/or ask questions
 * [Communications](https://github.com/usds/us-forms-system/wiki/Communications)
 ### Agencies Using the U.S. Forms System
