@@ -152,6 +152,7 @@ If the CircleCI process fails, see the [CircleCI configuration details wiki page
 - [ ] View the `package.json` file and ensure the version listed is the one just released.
 - [ ] Run `npm pack` to build the assets zip file. It will be created at `us-forms-system-{{ version }}.tgz`. *Do not* add this file to the repo.
 - [ ] In [GitHub releases](https://github.com/usds/us-forms-system/releases) select `Draft a new release`
+   + You can use [this template](https://github.com/usds/us-forms-system/blob/master/.github/release-notes.md)
 - [ ] Add the `tag`: `v{{ version }}`
 - [ ] Use `target`: `production`
 - [ ] Add release notes to the body
