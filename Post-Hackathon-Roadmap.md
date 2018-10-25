@@ -1,4 +1,4 @@
-# Post-Hackathon Roadmap (through Sept, 2018)
+# Post-Hackathon Roadmap (through Sept 2018)
 
 ### What have we already built?
 We have successfully created a schema-based way to build forms more efficiently based on the work that was done by the vets.gov team at the VA extending the _react-json-schemaform_ library from Mozilla. Our library has been extracted from the vets.gov codebase into its own repo, and 16 forms that are live in production on vets.gov are now using the U.S. Forms System. We’ve also provided more extensive documentation, and created a Starter App – also in its own repo – to help people who are new to using the USFS jump in and start building a form.
