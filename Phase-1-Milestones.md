@@ -1,3 +1,5 @@
+*NOTE: These milestones are outdated as they were for Phase 1 work.*
+
 ## May 2018
 * *[complete]* Community guidelines proposed 
 * *[complete]* Contributor guidelines drafted 
@@ -9,8 +11,6 @@
 #### June
 * ~Contractor(s) available to help~
 * *[complete]* Refactors
-   * Testing
-   * SASS
 * *[complete]* Initial drafts of developer documentation ready
 * *[complete]* Agency client identified (at this time, a few different non-VA teams are in play)
 
@@ -20,19 +20,11 @@
 * *[complete]* Contributions from identified "guinea pig" developers (also ongoing)
 * *[complete]* Ongoing code & doc updates
 
-#### Aug
-* Exemplar forms created
-   * Easy _(form TBD)_
-   * Medium _(form TBD)_
-   * Hard _(form TBD)_
-* Initial guidance documentation ready
-   * Best practices
-      * ~designing forms~
-   * Making the case for using the library
-   * PRA basics
+#### August
+* *[complete]* Exemplar forms created
+* *[complete]* Initial guidance documentation ready
 
-#### Sep
-* More exemplars?
-* Phase 2 work plan created
+#### September
+* *[complete]* Phase 2 work plan created
 * Agency client releases form in production
-* Release Phase 1 of U.S. Forms System, with listing on [code.gov](http://www.code.gov)
+* *[complete]* Release Phase 1 of U.S. Forms System, with listing on [code.gov](http://www.code.gov)
