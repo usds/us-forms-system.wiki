@@ -20,7 +20,7 @@
 
 ### Community
 * [Contribute!](https://github.com/usds/us-forms-system/blob/master/CONTRIBUTING.md)
-* [Contributer Calls](https://github.com/usds/us-forms-system/wiki/Communications)
+* [Contributor Calls](https://github.com/usds/us-forms-system/wiki/Communications)
 * [Bug Reports & Feature Requests](https://github.com/usds/us-forms-system/issues/new/choose)
 
 ### Research
