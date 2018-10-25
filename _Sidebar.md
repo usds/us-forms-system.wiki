@@ -13,9 +13,9 @@
 * Stable: **1.2.0** ([GitHub](https://github.com/usds/us-forms-system/releases/tag/v1.2.0), [npm](https://www.npmjs.com/package/us-forms-system))
 
 ### Developer Docs
-* [Complete Developer Documentation](https://github.com/usds/us-forms-system/blob/master/docs/README.md)
+* [Complete Documentation](https://github.com/usds/us-forms-system/blob/master/docs/README.md)
 * [Form Features](https://github.com/usds/us-forms-system/wiki/List-of-Available-of-Form-Features)
-* [Feature Gaps](https://github.com/usds/us-forms-system/wiki/List-of-Feature-Gaps)
+* [Feature Gaps](https://github.com/usds/us-forms-system/wiki/Inventory-of-Feature-Gaps)
 * [Using CircleCI](https://github.com/usds/us-forms-system/wiki/CircleCI-configuration-for-test-and-deployment)
 
 ### Community
