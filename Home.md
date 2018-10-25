@@ -12,3 +12,5 @@ Originally inspired by Mozilla's [react-jsonschema-form](https://github.com/mozi
 * [Anne Kainic](https://tools.usds.gov/team/anne-kainic),  Engineer
 * [Dave Methvin](https://tools.usds.gov/team/dave-methvin), Engineer
 * [Fatima Noor](https://tools.usds.gov/team/fatima-noor), Product Delivery Manager
+
+To contact the team, please [open an issue](https://github.com/usds/us-forms-system/issues/new/choose)!
