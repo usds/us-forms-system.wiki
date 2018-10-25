@@ -25,7 +25,7 @@ This project uses internal and external status reports, as described below.
 * **Internal** status reports are used within USDS, and are typically in "what have you done/what are you doing/what are your blockers" format during twice-weekly meetings.  At this time, no other regularly scheduled internal status reports have been requested.
 * **External** status reports are used to report to stakeholders within OMB. At this time, we provide a brief written update quarterly to OMB when they request it of us, which turns into a published update as part of the [Cross-Agency Priority Goal: Improving Customer Experience with Federal Services](https://www.performance.gov/CAP/CAP_goal_4.html) report.
 
-## Project Team
+## Phase 1 Project Team
 * [Julie Meloni](https://tools.usds.gov/team/julie-meloni),  Project Lead/Administrative POC
 * [Anne Kainic](https://tools.usds.gov/team/anne-kainic),  Engineering Lead
 * [Ju-Lie McReynolds](https://tools.usds.gov/team/ju-lie-mcreynolds), Product Manager
