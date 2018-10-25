@@ -1,5 +1,3 @@
-## Research & Testing Strategy
-
 As the team begins Phase 2 of this project, we will also kick off a new research phase that incorporates lessons learned from Phase 1.
 
 In general, the team will:
