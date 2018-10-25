@@ -1,6 +1,5 @@
 *NOTE: This is a work-in-progress.*
 
-## Table of Feature Gaps
 The following table is a list of known feature gaps in the current version of the US Forms System, and is subject to change as we continue to build out the system and learn more about the electronic forms needs across constituents (some items may never become features).
 
 | Feature  | Description | Notes |
