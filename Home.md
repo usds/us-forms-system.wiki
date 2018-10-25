@@ -8,10 +8,12 @@ This library enables you to build web-based forms using [React](https://reactjs.
 
 Originally inspired by Mozilla's [react-jsonschema-form](https://github.com/mozilla-services/react-jsonschema-form) library and based on successes at the Department of Veterans Affairs' [Vets.gov](https://vets.gov) site, we've created a version specific for building web-based forms styled using the [U.S. Web Design System](https://designsystem.digital.gov/) for a consistent look and feel across government.
 
-Here are some examples:
-* xxxx
-* xxxx
-* xxxx
+We maintain the code for several examples [in the library itself](https://github.com/usds/us-forms-system/tree/master/docs/examples), including the following:
+* CMS40B-E: Appication for Enrollment in Medicare Part B
+* DS-82: U.S. Passport Renewal Application for Eligible Individuals
+* SS-5: Application for Social Security Card
+* G-1145: USCIS E-Notification of Application/Petition Acceptance
+* 4506-T: Request for Transcript of Tax Return
 
 ## Current Project Team
 The folks executing against the [Phase 2 Roadmap](https://github.com/usds/us-forms-system/wiki/Current-Roadmap) include:
