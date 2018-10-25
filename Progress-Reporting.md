@@ -8,4 +8,4 @@ Quarterly updates are provided to the project sponsor in OMB and make their way 
 |Create and make available documentation, examples, and use cases to developers government-wide for planning, development, and pilots.|4QFY18|COMPLETE|See the [library](https://github.com/usds/us-forms-system) and [starter app](https://github.com/usds/us-forms-system-starter-app) repos.|
 |Identify agency candidates for proof-of-concept pilot using US Forms System, and secure agreement for participation.|3QFY18|Candidates identified (DHS, USDA)|Agencies could change priorities and drop out of the pilot. Will remain engaged on this front.|
 |Evaluate results of pilot(s) and determine project viability to scale broadly as a government-wide open source library housed and maintained outside of USDS.|4QFY18|not started|Depends on pilot completion.|
-|Feature the US Forms System on part of Code.gov|4QFY18|COMPLETE|
+|Feature the US Forms System on part of Code.gov|4QFY18|COMPLETE|[Entry](https://www.code.gov/#!/explore-code/agencies/EOP/repos/eop_usds_u_s_forms_system)
