@@ -1,4 +1,4 @@
-***THIS IS A WORK IN PROGRESS.***
+**NOTE: This comparative analysis was done during early discovery in Phase I.**
 
 ## Table of Contents
 [Overview](#overview) | [Competitors](#the-competitors) | [Criteria for Evaluation](#criteria-for-evaluation) | [Evaluation Charts](#evaluation-charts) | [Patterns & Key Takeaways Chart](#patterns--key-takeaways-chart) | [Noteworthy DX Features](#noteworthy-dx-features) |
