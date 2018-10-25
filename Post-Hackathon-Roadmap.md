@@ -1,3 +1,5 @@
+*NOTE: This roadmap is outdated as it was for Phase 1 work.*
+
 # Post-Hackathon Roadmap (through Sept 2018)
 
 ### What have we already built?
