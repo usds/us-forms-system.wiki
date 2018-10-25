@@ -1,6 +1,5 @@
 To keep focus on our [intended users](https://github.com/usds/us-forms-system/wiki/User-Personas-&-Scenarios) as we've developed the US Forms System, the team conducted several interviews with various developers.
 
-- [Developer Interview Template](https://github.com/usds/us-forms-system/wiki/Developer-Interview-Template)
 - [Developer Interview: Andy Nacin, April 16, 2018](https://github.com/usds/us-forms-system/wiki/Developer-Interview:-04.16.2018)
 - [Developer Interview: Jordan Kasper, April 18, 2018](https://github.com/usds/us-forms-system/wiki/Developer-Interview:-04.18.2018)
 - [Developer Interview: Ben Warfield & Neil Sharma, April 19, 2018](https://github.com/usds/us-forms-system/wiki/Developer-Interview:-04.19.2018)
