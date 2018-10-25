@@ -10,7 +10,7 @@
 
 ### Releases
 * [Release Process](https://github.com/usds/us-forms-system/wiki/Release-Process)
-* Current Stable release: 1.2.0 ([GitHub](https://github.com/usds/us-forms-system/releases/tag/v1.2.0), [npm](https://www.npmjs.com/package/us-forms-system))
+* Current Stable: **1.2.0** ([GitHub](https://github.com/usds/us-forms-system/releases/tag/v1.2.0), [npm](https://www.npmjs.com/package/us-forms-system))
 
 ### Developer Docs
 * [Complete Developer Documentation](https://github.com/usds/us-forms-system/blob/master/docs/README.md)
