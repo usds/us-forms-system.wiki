@@ -1,5 +1,3 @@
-# Articles Relevant to Open Source, Forms, and Front End Systems
-
 ## [User Research Is Not Illegal, Uncle Sam](https://medium.com/@ErieMeyer/user-research-is-not-illegal-uncle-sam-51f2f92a280a)
 An article by Erie Meyer (co-founder of USDS) outlining how Usability Testing is separate from PRA and does not fall under its jurisdiction.
 
