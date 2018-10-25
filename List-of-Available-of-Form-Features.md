@@ -1,8 +1,7 @@
 
-_Note: This is a **work-in-progress document**._
-
 # Table of Form Features
-See [below](#more-info-on-available-features) for screenshots and more information about each of these features. 
+
+The following features are currently in the stable release of the library. See [below](#more-info-on-available-features) for screenshots and more information about each of these features. 
 
 For additional information about how to implement these features in your form, please reference ["Available form features and usage guidelines"](https://github.com/usds/us-forms-system/blob/master/docs/building-a-form/available-form-features-and-usage-guidelines.md) in the technical documentation. 
 
