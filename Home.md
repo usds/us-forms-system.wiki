@@ -4,6 +4,9 @@
 
 **Current Stable Version: 1.2.0** ([GitHub](https://github.com/usds/us-forms-system/releases/tag/v1.2.0), [npm](https://www.npmjs.com/package/us-forms-system))
 
+
+**At the present time, the USDS is focusing on higher-impact priorities until it can find a partner interested in turning the library into a generally useful form building tool. As a result, the project is currently receiving minimal updates and maintenance.**
+
 This library enables you to build web-based forms using [React](https://reactjs.org) and the [JSON Schema standard](http://json-schema.org/). Instead of building and configuring your React components from scratch, use this library and guidance to describe the form fields in a JSON Schema configuration file, which will then render the backing React components necessary to build your form.
 
 Originally inspired by Mozilla's [react-jsonschema-form](https://github.com/mozilla-services/react-jsonschema-form) library and based on successes at the Department of Veterans Affairs' [Vets.gov](https://vets.gov) site, we have created a version specific for building web-based forms styled using the [U.S. Web Design System](https://designsystem.digital.gov/) for a consistent look and feel across government.
@@ -17,17 +20,11 @@ We maintain the code for several examples [in the library itself](https://github
 
 *This repository is proudly listed at [Code.gov](https://www.code.gov/#!/explore-code/agencies/EOP/repos/eop_usds_u_s_forms_system)*
 
-## Current Project Team
-The folks executing against the [Phase 2 Roadmap](https://github.com/usds/us-forms-system/wiki/Current-Roadmap) include:
-* [Anne Kainic](https://tools.usds.gov/team/anne-kainic),  Engineer
-* [Dave Methvin](https://tools.usds.gov/team/dave-methvin), Engineer
-* [Fatima Noor](https://tools.usds.gov/team/fatima-noor), Product Manager
-
 To contact the team, please [open an issue](https://github.com/usds/us-forms-system/issues/new/choose)!
 
 ***
 
-**Why Even Do This?**
+**Background**
 
 The federal government maintains around 23,000 forms, which are used to carry out its essential functions and provide critical services and benefits. In the case of paper-only forms, workers spend innumerable hours recreating and quality checking handwritten entries. Where digital forms exist, they are often simply fillable PDFs that still require manual processing because the data isn't collected in a format that can be automatically processed. The need to manually process both of these types of forms leads to more than 11.4 billion hours of paperwork annually.
 
